@@ -98,3 +98,4 @@
 - 2026-11-28 | 18:00 matn | Mijozlar bazasi menejer telefonida emas, biznesda qolsin: 5 qoida (biznes raqami/akkaunti, har murojaat bitta joyda, kelishuv izohi, keyingi qadam vazifa, kirish huquqlarini egasi boshqaradi)
 - 2026-11-29 | 09:00 rasm | Bayram kunlari ish tartibini oldindan e'lon qilish: 3 joy (kanal/Instagram, xarita profilida bayram ish vaqti, avtojavob) + ochilish sanasi aniq
 - 2026-11-29 | 13:00 video | Saytdan kelgan ariza yo'qolmasin: 3 qoida (darhol Telegram guruh/CRM'ga tushsin, mas'ul aniq, oyda bir sinov ariza)
+- 2026-11-29 | 18:00 karusel | Sayt matni sotishi uchun 4 qoida («biz» emas «siz», xususiyat emas foyda, umumiy so'z emas aniqlik — narx/muddat/shartlar, o'qishga oson: sarlavha, qisqa abzats, ro'yxat)

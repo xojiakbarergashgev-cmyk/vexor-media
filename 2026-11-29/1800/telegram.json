@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-11-29/1800/s1.png",
+    "caption": "<b>Sayt matni sotishi uchun 4 qoida ✍️</b>\n\nDizayn chiroyli, tashrif bor — lekin ariza kam? Ko'pincha sabab matnda: mijoz o'zi izlagan javobni topa olmaydi.\n\n✅ «Biz» emas — «siz» haqida yozing\n✅ Xususiyat emas — mijozga foydasini ayting\n✅ «Arzon va sifatli» o'rniga aniq narx, muddat, shartlar\n✅ Qisqa abzats, sarlavha, ro'yxat — telefonda o'qilsin\n\nHar bir qoida misoli bilan — slaydlarda 👉\n\nSaytingiz matnini mijoz ko'zi bilan ko'rib chiqamiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#sayt #marketing #biznes",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-11-29/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-11-29/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-11-29/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-11-29/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-11-29/1800/s6.png"
+   }
+  ]
+ }
+}
