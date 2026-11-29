@@ -1,0 +1,12 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-11-29/1300/video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 17,
+  "supports_streaming": true,
+  "parse_mode": "HTML",
+  "caption": "<b>Saytdan ariza keldi — uni kim ko'radi? 📥</b>\n\nAriza pochtada yotib qolsa, mijoz kutib o'tirmaydi — boshqa joyga yozadi. Buni oldini olish uchun:\n\n1️⃣ Har yangi ariza darhol Telegram ish guruhiga yoki CRM'ga tushsin\n2️⃣ Har ariza uchun mas'ul aniq bo'lsin — «kimdir javob berar» deb qolmasin\n3️⃣ Oyda bir marta o'zingiz sinab ariza qoldiring: xabar keldimi, qancha vaqtda javob berildi?\n\nSaytingiz formasini Telegram yoki CRM'ga ulab beramiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#sayt #CRM #vexoruz"
+ }
+}
