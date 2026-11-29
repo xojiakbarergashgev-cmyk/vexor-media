@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-11-29/0900/post.png",
+  "caption": "<b>🎄 Bayramda dam olasizmi? Mijozga oldindan ayting!</b>\n\nYangi yil yaqin. Mijoz yopiq eshikka kelsa yoki xabariga kunlab javob olmasa, keyingi safar boshqa joyga yozishi mumkin.\n\nIsh tartibini 3 joyda e'lon qiling:\n✅ <b>Kanal va Instagram</b> — qaysi kunlar yopiq, qachon qayta ochilasiz\n✅ <b>Xarita profili</b> — Google / Yandex'da bayram kunlari ish vaqtini kiriting\n✅ <b>Avtojavob</b> — dam olish kunlari ham xabar javobsiz qolmasin\n\nOchilish sanasini aniq yozing — «tez orada» emas 👆\n\nAvtojavob yoki CRM sozlashda yordam kerakmi? Konsultatsiya bepul.\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#biznes #mijoz #vexor",
+  "parse_mode": "HTML"
+ }
+}
