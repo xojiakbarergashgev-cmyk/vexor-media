@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-11-30/0900/post.png",
+  "caption": "<b>📌 Profilga kirgan mijoz nimani birinchi ko'radi?</b>\n\nInstagram'da 3 ta postni profil tepasiga qadab qo'yish mumkin. Yangi mijoz aynan shularni birinchi ko'radi — ularni tasodifiy postlarga berib qo'ymang.\n\nQadab qo'yishga arziydigan 3 post:\n✅ <b>Nima qilasiz va narx</b> — xizmatlar ro'yxati, narx yoki «...dan boshlab»\n✅ <b>Ish natijasi</b> — haqiqiy ish: qanday vazifa bo'lgan, nima natija chiqqan\n✅ <b>Qanday buyurtma berish</b> — qadamlar va qayerga yozish kerakligi\n\nQanday qilinadi: post ustidagi ••• → «Profilga qadash» (Pin) 👆\n\nProfilingizni birga ko'rib chiqamizmi? Konsultatsiya bepul.\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#instagram #smm #vexor",
+  "parse_mode": "HTML"
+ }
+}

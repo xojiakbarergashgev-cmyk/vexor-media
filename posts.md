@@ -99,3 +99,4 @@
 - 2026-11-29 | 09:00 rasm | Bayram kunlari ish tartibini oldindan e'lon qilish: 3 joy (kanal/Instagram, xarita profilida bayram ish vaqti, avtojavob) + ochilish sanasi aniq
 - 2026-11-29 | 13:00 video | Saytdan kelgan ariza yo'qolmasin: 3 qoida (darhol Telegram guruh/CRM'ga tushsin, mas'ul aniq, oyda bir sinov ariza)
 - 2026-11-29 | 18:00 karusel | Sayt matni sotishi uchun 4 qoida («biz» emas «siz», xususiyat emas foyda, umumiy so'z emas aniqlik — narx/muddat/shartlar, o'qishga oson: sarlavha, qisqa abzats, ro'yxat)
+- 2026-11-30 | 09:00 rasm | Instagram'da qadalgan (Pin) 3 post: nima qilasiz va narx, ish natijasi, qanday buyurtma berish (••• → Profilga qadash)
