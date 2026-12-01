@@ -102,3 +102,4 @@
 - 2026-11-30 | 09:00 rasm | Instagram'da qadalgan (Pin) 3 post: nima qilasiz va narx, ish natijasi, qanday buyurtma berish (••• → Profilga qadash)
 - 2026-12-01 | 09:00 rasm | Ko'p so'raladigan savollarga tayyor javob (tezkor javoblar): 3 foyda (tez javob, bir xil to'g'ri ma'lumot, shaxsiy qo'shimcha) — Telegram/WhatsApp Business
 - 2026-12-01 | 13:00 video | Oflayn mijozni onlaynga: QR kod — 3 qoida (ko'zga tashlanadigan joy: kassa/chek/qadoq, bitta aniq manzil: kanal/Instagram/sayt, skanerlash sababini yozish)
+- 2026-12-01 | 18:00 matn | Yil yakuni: biznesning onlayn qismini tekshirish — 5 savol (mijozlar manbasi, qaysi reklama natija berdi, qaysi kontent yozishma keltirdi, ma'lumotlar dolzarbmi, hammasi biznes nomida va kirishlar xavfsizmi)
