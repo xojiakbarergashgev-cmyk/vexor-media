@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-01/0900/post.png",
+  "caption": "<b>💬 Bir savolga har kuni qayta yozmang</b>\n\n«Narxi qancha?», «Qayerdasizlar?», «Qanday buyurtma beraman?» — bu savollar har kuni keladi. Javobni bir marta yaxshilab yozib, tayyor shablon qilib qo'ying.\n\n✅ <b>Tez javob</b> — mijoz kutib qolmaydi, raqobatchiga ketmaydi\n✅ <b>Bir xil to'g'ri ma'lumot</b> — kim javob bersa ham narx, manzil va shartlar bir xil\n✅ <b>Shaxsiy qo'shimcha</b> — shablon asos, mijoz ismini yozib, savoliga moslang\n\nQayerda: Telegram Business yoki WhatsApp Business'dagi «Tezkor javoblar» bo'limi 👆\n\nMijoz bilan yozishmani tartibga solishni birga ko'rib chiqamizmi? Konsultatsiya bepul.\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#mijoz #biznes #vexor",
+  "parse_mode": "HTML"
+ }
+}
