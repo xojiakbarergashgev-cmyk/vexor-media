@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-02/0900/post.png",
+  "caption": "<b>📇 Telegram profilingiz — biznes vizitkangiz</b>\n\nMijoz sizga yozishdan oldin profilingizni ochib qaraydi. U yerda faqat ism va raqam bo'lsa, savollar ko'payadi, javob kutish cho'ziladi.\n\nTelegram Business'da 3 ta sozlama buni hal qiladi:\n✅ <b>Ish vaqti</b> — mijoz qachon javob olishini oldindan biladi\n✅ <b>Manzil</b> — xaritada bir bosishda ochiladi\n✅ <b>Salomlashish xabari</b> — yangi mijoz birinchi yozganda darhol avtomatik javob oladi\n\nQayerda: Sozlamalar → Telegram Business (Telegram Premium obunasi kerak) 👆\n\nMijoz bilan yozishma va avtomatlashtirishni birga sozlaymizmi? Konsultatsiya bepul.\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#telegram #biznes #vexor",
+  "parse_mode": "HTML"
+ }
+}
