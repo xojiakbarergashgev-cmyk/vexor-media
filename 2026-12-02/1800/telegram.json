@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-02/1800/s1.png",
+    "caption": "<b>Doimiy mijoz dasturi: qayta xarid uchun 4 qadam 🔁</b>\n\nYangi mijoz topish qimmat. Bir marta kelgan mijozni qaytarish esa ko'pincha osonroq — faqat unga qaytish uchun sabab bering.\n\n✅ Qoidani oddiy qiling — bir jumlada tushunilsin\n✅ Hisobni bitta joyda yuriting — CRM, kassa yoki Telegram bot\n✅ Mijoz balansini ko'rsin — xariddan keyin qisqa xabar\n✅ Avval hisoblang — bonus foydani yeb qo'ymasin\n\nHar bir qadam batafsil — slaydlarda 👉\n\nBonus hisobini avtomatik yuritadigan tizimni birga sozlaymiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #biznes #mijozlar",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-02/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-02/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-02/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-02/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-02/1800/s6.png"
+   }
+  ]
+ }
+}
