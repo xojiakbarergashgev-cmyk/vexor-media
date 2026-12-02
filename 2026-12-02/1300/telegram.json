@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-02/1300/video.mp4",
+  "caption": "<b>🎁 Yangi yil sovg'asi — sizning biznesingizdan</b>\n\nBayram oldidan ko'pchilik «nima sovg'a qilsam?» deb o'ylaydi. Sovg'a sertifikati shu savolga tayyor javob bo'lishi mumkin.\n\n✅ <b>Chiroyli ko'rinish</b> — elektron va bosma variant, brend ranglarida\n✅ <b>Aniq shartlar</b> — summa, amal qilish muddati, qanday ishlatiladi\n✅ <b>Oson olish</b> — saytda yoki Telegram'da tugma va onlayn to'lov\n\nSertifikat sotuvini sayt yoki bot orqali birga sozlaymizmi? Konsultatsiya bepul.\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#biznes #sovgasertifikati #vexor",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}

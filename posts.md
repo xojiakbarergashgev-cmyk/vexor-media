@@ -104,3 +104,4 @@
 - 2026-12-01 | 13:00 video | Oflayn mijozni onlaynga: QR kod — 3 qoida (ko'zga tashlanadigan joy: kassa/chek/qadoq, bitta aniq manzil: kanal/Instagram/sayt, skanerlash sababini yozish)
 - 2026-12-01 | 18:00 matn | Yil yakuni: biznesning onlayn qismini tekshirish — 5 savol (mijozlar manbasi, qaysi reklama natija berdi, qaysi kontent yozishma keltirdi, ma'lumotlar dolzarbmi, hammasi biznes nomida va kirishlar xavfsizmi)
 - 2026-12-02 | 09:00 rasm | Telegram profilini biznes vizitkaga aylantirish: Telegram Business'da 3 sozlama (ish vaqti, manzil, salomlashish xabari) — Premium kerak
+- 2026-12-02 | 13:00 video | Sovg'a sertifikatini onlayn sotish (Yangi yil) — 3 qoida (chiroyli elektron/bosma ko'rinish, aniq shartlar: summa/muddat/ishlatish, oson olish: sayt/Telegram tugma + onlayn to'lov)
