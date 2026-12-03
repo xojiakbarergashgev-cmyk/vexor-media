@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-03/1300/video.mp4",
+  "caption": "<b>Reklamadan ariza keladi, lekin sotuv yo'qmi? 🤔</b>\n\nInstagram reklamasidagi ariza formasi (lid forma) ham to'g'ri sozlanishi kerak:\n\n✅ <b>Forma qisqa</b> — ism va telefon yetarli\n✅ <b>Bitta saralovchi savol</b> — «Qaysi xizmat kerak?» yoki «Qachon?»\n✅ <b>Tez javob</b> — ariza darhol CRM yoki Telegram guruhga tushsin\n\nTarget reklama va arizalarni CRM'ga ulashni birga sozlaymiz — bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #instagram #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}
