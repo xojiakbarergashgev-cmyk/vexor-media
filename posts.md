@@ -107,3 +107,4 @@
 - 2026-12-02 | 13:00 video | Sovg'a sertifikatini onlayn sotish (Yangi yil) — 3 qoida (chiroyli elektron/bosma ko'rinish, aniq shartlar: summa/muddat/ishlatish, oson olish: sayt/Telegram tugma + onlayn to'lov)
 - 2026-12-02 | 18:00 karusel | Doimiy mijoz dasturi (bonus/keshbek) — 4 qadam (oddiy qoida, hisob bitta joyda: CRM/kassa/bot, mijoz balansini ko'rsin + eslatma, avval foydani hisoblash va natijani kuzatish)
 - 2026-12-03 | 09:00 rasm | Reels muqovasi (cover) — profil yuzi: 3 qoida (katta sarlavha 3–5 so'z, matn markazda — to'rda chetlari qirqiladi, bir xil uslub) — «Muqovani tahrirlash»
+- 2026-12-03 | 13:00 video | Instagram reklamasidagi lid forma — sifatli ariza uchun 3 qoida (qisqa forma: ism+telefon, bitta saralovchi savol, darhol CRM/Telegram guruhga va tez javob)
