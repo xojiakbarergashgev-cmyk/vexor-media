@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-03/0900/post.png",
+  "caption": "<b>🎬 Reels muqovasi — profilingiz yuzi</b>\n\nYangi mijoz sizni topganda avval profilingizga kiradi va to'rga qaraydi. Tasodifiy kadrlar bo'lsa — nima qilishingiz tushunarsiz. O'qiladigan muqovalar bo'lsa — bir qarashda tushunadi.\n\n3 ta oddiy qoida:\n✅ <b>Katta sarlavha</b> — 3–5 so'z, telefonda ham o'qilsin\n✅ <b>Matn markazda</b> — profil to'rida muqova chetlari qirqiladi\n✅ <b>Bir xil uslub</b> — bir rang, bir shrift, tartibli to'r\n\nQayerda: Reels joylashda → «Muqovani tahrirlash» (Edit cover) 👆\n\nInstagram sahifangizni birga tartibga keltiramizmi? Konsultatsiya bepul.\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#instagram #smm #vexor",
+  "parse_mode": "HTML"
+ }
+}
