@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-04/1300/video.mp4",
+  "caption": "<b>Mijoz sizni Instagram qidiruvida topa oladimi? 🔍</b>\n\nKo'pchilik xizmatni nomi bilan emas, so'z bilan qidiradi: «tort Toshkent», «kiyim ijarasi». Profilingiz chiqishi uchun:\n\n✅ <b>Ism maydoni</b> — faoliyat + shahar (masalan: «Malika | Tortlar Toshkent»)\n✅ <b>Post matnida kalit so'zlar</b> — mijoz qanday qidirsa, shunday yozing\n✅ <b>3–5 ta mos xeshteg</b> — ko'p va umumiy emas\n\nInstagram profilingizni birga ko'rib chiqamiz — bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#instagram #smm #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}
