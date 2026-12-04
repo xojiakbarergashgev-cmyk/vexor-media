@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-04/1800/s1.png",
+    "caption": "<b>Sayt buyurtma qilishdan oldin: 4 narsani tayyorlang 📝</b>\n\nSayt ko'pincha dizayn tufayli emas, ma'lumot kelmagani uchun cho'zilib ketadi. Oldindan tayyorlab qo'ysangiz, ish tezlashadi va natija siz kutgandek chiqadi.\n\n✅ Maqsad va mijoz — sayt nima qilishi kerak\n✅ Matn va narxlar — xizmatlar, narx, muddat, savollar\n✅ Haqiqiy rasmlar — mahsulot, ish joyi, tayyor ishlar\n✅ Brend va namunalar — logotip, ranglar, yoqqan 2–3 sayt\n\nHar biri batafsil — slaydlarda 👉\n\nQayerdan boshlashni bilmasangiz, birga ro'yxat tuzamiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#vebsayt #biznes #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-04/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-04/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-04/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-04/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-04/1800/s6.png"
+   }
+  ]
+ }
+}
