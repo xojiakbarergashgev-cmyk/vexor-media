@@ -109,3 +109,4 @@
 - 2026-12-03 | 09:00 rasm | Reels muqovasi (cover) — profil yuzi: 3 qoida (katta sarlavha 3–5 so'z, matn markazda — to'rda chetlari qirqiladi, bir xil uslub) — «Muqovani tahrirlash»
 - 2026-12-03 | 13:00 video | Instagram reklamasidagi lid forma — sifatli ariza uchun 3 qoida (qisqa forma: ism+telefon, bitta saralovchi savol, darhol CRM/Telegram guruhga va tez javob)
 - 2026-12-03 | 18:00 matn | Saytni mijoz ko'zi bilan telefonda tekshirish — 5 qadam (birinchi ekran tushunarli, raqam/tugmalar bosiladi, matn kattalashtirmasdan o'qiladi, arizani o'zi yuborib yetib kelishini tekshirish, mobil internetda tezlik) + yaqiningizga sinab ko'rdirish
+- 2026-12-04 | 09:00 rasm | Telegram bot sizga kerakmi? 3 belgi (bir xil savollar ko'p, buyurtma tartibsiz keladi, ish vaqtidan keyin ham yozishadi)

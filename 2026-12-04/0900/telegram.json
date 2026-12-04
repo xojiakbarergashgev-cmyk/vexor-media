@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-04/0900/post.png",
+  "caption": "<b>🤖 Telegram bot sizga kerakmi?</b>\n\nBot hamma biznesga ham shart emas. Lekin quyidagilar tanish bo'lsa — vaqtingiz behuda ketyapti:\n\n✅ <b>Bir xil savollar ko'p</b> — narx, menyu, manzilni har kuni qayta yozasiz\n✅ <b>Buyurtma tartibsiz keladi</b> — manzil, telefon, miqdor chatlarda yo'qoladi\n✅ <b>Kechasi ham yozishadi</b> — ish vaqtidan keyingi xabar ertalabgacha javobsiz qoladi\n\nBot tayyor javob beradi, buyurtmani tartibli yig'adi va sizga yoki CRM'ga yuboradi.\n\n2 tasi to'g'ri kelsa — biznesingizga qanday bot mosligini birga ko'rib chiqamiz. Konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#telegrambot #avtomatlashtirish #vexor",
+  "parse_mode": "HTML"
+ }
+}
