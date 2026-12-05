@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-05/1300/video.mp4",
+  "caption": "<b>Yangi yil tabrigi mijozga spam bo'lib ketmasin 🎄</b>\n\nHammaga bir xil «Hurmatli mijoz» xabari o'qilmay qoladi. Esda qoladigan tabrik uchun:\n\n✅ <b>Ism bilan murojaat</b> — ismni CRM yoki mijozlar bazasidan oling\n✅ <b>Avval rahmat, keyin taklif</b> — qisqa va samimiy, sotuv ikkinchi o'rinda\n✅ <b>Kichik sovg'a (ixtiyoriy)</b> — doimiy mijozlarga bonus, shartlari va muddati aniq\n\nMijozlar bazasini tartibga solib, tabrikni birga rejalashtiramiz — bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#crm #mijoz #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}

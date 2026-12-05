@@ -113,3 +113,4 @@
 - 2026-12-04 | 13:00 video | Instagram qidiruvida topilish: 3 qoida (ism maydoniga faoliyat + shahar, post matnida kalit so'zlar, 3–5 ta mos xeshteg)
 - 2026-12-04 | 18:00 karusel | Sayt buyurtma qilishdan oldin 4 narsani tayyorlang (maqsad va mijoz, matn va narxlar, haqiqiy rasmlar, brend va namunalar)
 - 2026-12-05 | 09:00 rasm | Sahifangizni o'g'irlatmang: firibgar xabarning 3 belgisi (shoshiltiradi, begona havola, kod so'raydi) + ilovaning o'zidan tekshirish, 2 bosqichli tasdiqlash
+- 2026-12-05 | 13:00 video | Yangi yil tabrigi mijozga spam bo'lmasin: 3 qoida (ism bilan shaxsiy murojaat — CRM/bazadan, avval rahmat keyin taklif, ixtiyoriy kichik sovg'a aniq shart/muddat bilan)
