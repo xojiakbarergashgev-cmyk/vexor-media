@@ -116,3 +116,4 @@
 - 2026-12-05 | 13:00 video | Yangi yil tabrigi mijozga spam bo'lmasin: 3 qoida (ism bilan shaxsiy murojaat — CRM/bazadan, avval rahmat keyin taklif, ixtiyoriy kichik sovg'a aniq shart/muddat bilan)
 - 2026-12-05 | 18:00 matn | Direktdagi yozishmani buyurtmaga aylantirish — 5 qoida (salom va ism, savolga aniq javob/narx, bitta aniqlovchi savol, keyingi qadamni taklif qilish, javob kelmasa bir marta eslatish + CRM'da sana) + tayyor javoblar
 - 2026-12-06 | 09:00 rasm | Mahsulot rasmini telefonda chiroyli olish: 3 qoida (kunduzgi yorug'lik, flashsiz; oddiy toza fon; linzani artish + bir necha burchak)
+- 2026-12-06 | 13:00 video | Yetkazib berish shartlarini ochiq yozish: 3 qoida (narxi va bepul chegarasi, muddat va hudud, to'lov usuli)

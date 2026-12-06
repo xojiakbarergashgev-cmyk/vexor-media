@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-06/1300/video.mp4",
+  "caption": "<b>«Yetkazib berasizlarmi?» — bu savolni kutmang 🚚</b>\n\nShartlar yozilmagan bo'lsa, mijoz ko'pincha so'rab o'tirmaydi — shartlari aniq do'konni tanlaydi. Sayt, Instagram yoki kanalda shu 3 narsa ochiq tursin:\n\n✅ <b>Narxi</b> — yetkazish qancha va qaysi summadan bepul\n✅ <b>Muddat va hudud</b> — shahar ichida va viloyatlarga necha kunda\n✅ <b>To'lov usuli</b> — naqd, karta yoki onlayn\n\nYetkazish shartlari tushunarli onlayn do'kon yoki sahifa kerakmi? Bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#onlaynsavdo #sayt #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}
