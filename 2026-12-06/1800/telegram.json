@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-06/1800/s1.png",
+    "caption": "<b>Mijoz o'zi yozilsin: onlayn yozilish — 4 qoida 🗓</b>\n\nSalon, klinika, o'quv markazi yoki avtoservis — vaqt kelishish uchun «Ertaga bo'shmisiz? Soat nechada?» deb o'nlab xabar yozishasizmi? Onlayn yozilishda mijoz bo'sh vaqtni o'zi tanlaydi.\n\n✅ Xizmat, narx va davomiylik ko'rinsin\n✅ Faqat haqiqiy bo'sh vaqt — band vaqt chiqmasin\n✅ Avtomatik tasdiq va eslatma\n✅ Har bir yozuv bitta mijozlar bazasida\n\nBatafsil — slaydlarda 👉\n\nSayt, Telegram bot yoki CRM — qaysi biri sizga mosligini birga aniqlaymiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#avtomatlashtirish #CRM #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-06/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-06/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-06/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-06/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-06/1800/s6.png"
+   }
+  ]
+ }
+}
