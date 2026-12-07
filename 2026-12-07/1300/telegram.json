@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-07/1300/video.mp4",
+  "caption": "<b>Reklamangiz rad etildimi? Sababi ko'pincha oddiy 🚫</b>\n\nInstagram/Facebook'da e'lon tekshiruvdan o'tishi uchun shu 3 qoidaga qarang:\n\n✅ <b>Shaxsga tegmang</b> — «Ortiqcha vazningiz bormi?» emas, mahsulot nima berishini yozing\n✅ <b>Yolg'on va'da yo'q</b> — «100% kafolat», «1 kunda natija» kabi gaplarsiz\n✅ <b>Havola ishlasin</b> — e'londagi taklif ochilgan sahifada ham bo'lsin\n\nRad etilsa, sababini o'qing, tuzating va qayta ko'rib chiqishni so'rang.\n\nTarget reklamani to'g'ri sozlashda yordam kerakmi? Bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #smm #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}

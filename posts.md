@@ -119,3 +119,4 @@
 - 2026-12-06 | 13:00 video | Yetkazib berish shartlarini ochiq yozish: 3 qoida (narxi va bepul chegarasi, muddat va hudud, to'lov usuli)
 - 2026-12-06 | 18:00 karusel | Onlayn yozilish (xizmat biznesi): 4 qoida (xizmat/narx/davomiylik ko'rinsin, faqat haqiqiy bo'sh vaqt, avtomatik tasdiq va eslatma, har yozuv bitta bazada — CRM)
 - 2026-12-07 | 09:00 rasm | Profildagi (bio) havola: 3 qoida (asosiy manzil birinchi — sayt/Telegram/buyurtma, nomi aniq — mijoz tilida, telefonda bosib tekshirish)
+- 2026-12-07 | 13:00 video | Target reklama rad etilmasligi uchun 3 qoida (shaxsga tegmaslik — foydani yozish, yolg'on va'da yo'q, havola ishlasin va taklif sahifada ham bo'lsin) + rad etilsa tuzatib qayta ko'rib chiqishni so'rash
