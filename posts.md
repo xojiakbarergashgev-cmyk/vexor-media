@@ -120,3 +120,4 @@
 - 2026-12-06 | 18:00 karusel | Onlayn yozilish (xizmat biznesi): 4 qoida (xizmat/narx/davomiylik ko'rinsin, faqat haqiqiy bo'sh vaqt, avtomatik tasdiq va eslatma, har yozuv bitta bazada — CRM)
 - 2026-12-07 | 09:00 rasm | Profildagi (bio) havola: 3 qoida (asosiy manzil birinchi — sayt/Telegram/buyurtma, nomi aniq — mijoz tilida, telefonda bosib tekshirish)
 - 2026-12-07 | 13:00 video | Target reklama rad etilmasligi uchun 3 qoida (shaxsga tegmaslik — foydani yozish, yolg'on va'da yo'q, havola ishlasin va taklif sahifada ham bo'lsin) + rad etilsa tuzatib qayta ko'rib chiqishni so'rash
+- 2026-12-07 | 18:00 matn | Sayt bor, lekin hech kim kirmayapti: saytga odam olib keladigan 5 yo'l (Instagram/Telegram havolalari, xarita profilida sayt manzili, Google qidiruvi + Search Console, oflayn: vizitka/chek/QR, target reklama taklif sahifasiga)
