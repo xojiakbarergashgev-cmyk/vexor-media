@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-07/0900/post.png",
+  "caption": "<b>🔗 Profildagi havola mijozni qayerga olib boradi?</b>\n\nOdam profilingizga kirdi, qiziqdi — endi keyingi qadamni bio'dagi havoladan qidiradi. Havola noto'g'ri joyga olib borsa yoki ochilmasa, mijoz shu yerda to'xtaydi.\n\n✅ <b>Asosiy manzil birinchi</b> — sayt, Telegram yoki buyurtma sahifasi; Instagram'da bir nechta havola qo'shsangiz ham eng muhimi tepada tursin\n✅ <b>Nomi aniq bo'lsin</b> — «Narxlar», «Buyurtma berish» kabi mijoz tushunadigan so'zlar\n✅ <b>Bosib tekshiring</b> — telefonda ochib ko'ring: ishlaydimi, to'g'ri sahifaga olib boradimi\n\nBugun profilingizga mijoz ko'zi bilan kirib, havolani bir bosib ko'ring 👆\n\nSahifangiz va saytingizni birga ko'rib chiqamiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#smm #instagram #vexor",
+  "parse_mode": "HTML"
+ }
+}
