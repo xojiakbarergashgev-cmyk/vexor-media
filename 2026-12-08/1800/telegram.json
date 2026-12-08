@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-08/1800/s1.png",
+    "caption": "<b>Xodim ketsa, mijozlar ham ketmasin 👥</b>\n\nMenejer ishdan ketdi — mijozlar raqami va yozishmalar uning telefonida qoldi. Tanish holatmi? Mijozlar bazasi biznesda turishi uchun 4 qoida:\n\n✅ Yozishma — biznes raqami va akkauntida\n✅ Har bir mijoz — CRM'da, tarixi bilan\n✅ Asosiy kirishlar — egasida, xodimga faqat kerakli huquq\n✅ Ketishdan oldin ishni topshirish tartibi\n\nBatafsil — slaydlarda 👉\n\nCRM'ni sozlash va arizalarni bitta bazaga yig'ishda yordam beramiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #biznes #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-08/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-08/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-08/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-08/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-08/1800/s6.png"
+   }
+  ]
+ }
+}
