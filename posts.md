@@ -122,3 +122,4 @@
 - 2026-12-07 | 13:00 video | Target reklama rad etilmasligi uchun 3 qoida (shaxsga tegmaslik — foydani yozish, yolg'on va'da yo'q, havola ishlasin va taklif sahifada ham bo'lsin) + rad etilsa tuzatib qayta ko'rib chiqishni so'rash
 - 2026-12-07 | 18:00 matn | Sayt bor, lekin hech kim kirmayapti: saytga odam olib keladigan 5 yo'l (Instagram/Telegram havolalari, xarita profilida sayt manzili, Google qidiruvi + Search Console, oflayn: vizitka/chek/QR, target reklama taklif sahifasiga)
 - 2026-12-08 | 09:00 rasm | Reklamani har kuni o'zgartirmang: 3 qoida (vaqt bering — katta o'zgarish algoritmni qaytadan o'rgatadi, bittadan o'zgartiring, his emas raqamga qarang: ariza soni va narxi)
+- 2026-12-08 | 13:00 video | Mijoz qo'ng'irog'ini qabul qilish: 3 qoida (biznes nomi va ism bilan salom, aniq javob + keyingi qadam, javobsiz qo'ng'iroqqa tez qayta qo'ng'iroq + CRM'ga yozish)

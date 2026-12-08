@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-08/1300/video.mp4",
+  "caption": "<b>📞 Mijoz qo'ng'iroq qildi — keyin nima?</b>\n\nReklama, sayt, Instagram — hammasi bitta qo'ng'iroq uchun ishlaydi. O'sha qo'ng'iroqda gapni qanday boshlaysiz, shunga ko'p narsa bog'liq.\n\n✅ <b>To'g'ri salom</b> — «Allo» emas, biznes nomi va ismingiz: «Assalomu alaykum, ..., Aziz eshitaman»\n✅ <b>Aniq javob</b> — narx yoki muddatga aniq javob va keyingi qadam: uchrashuv, taklif yoki buyurtma\n✅ <b>Javobsiz qolmasin</b> — ko'tarolmagan qo'ng'iroqqa tez qayta qo'ng'iroq qiling va CRM'ga yozib qo'ying\n\nMurojaatlar daftar, telefon va xotirada tarqalib ketmasin — CRM bilan hammasi bitta joyda turadi. Bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#crm #mijoz #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}
