@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-08/0900/post.png",
+  "caption": "<b>⏳ Reklamani har kuni o'zgartirmang</b>\n\nReklamani yoqdingiz, ertasiga ariza kam — darrov matnni, rasmni, auditoriyani almashtirgingiz keladi. Lekin har katta o'zgarishdan keyin reklama tizimi auditoriyani qaytadan o'rgana boshlaydi va natija yana kechikadi.\n\n✅ <b>Vaqt bering</b> — xulosani bir kunda emas, bir necha kundan keyin chiqaring\n✅ <b>Bittadan o'zgartiring</b> — bir vaqtda faqat matn yoki faqat rasm, shunda nima ta'sir qilganini bilasiz\n✅ <b>Raqamga qarang</b> — «yoqmayapti» hissi bilan emas, ariza soni va bitta ariza narxi bilan\n\nReklamangiz ishlab turgan bo'lsa, bugun o'zgartirishdan oldin bir savol bering: «Yetarli ma'lumot to'plandimi?» 🤔\n\nReklamangizni birga ko'rib chiqamiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #reklama #vexor",
+  "parse_mode": "HTML"
+ }
+}
