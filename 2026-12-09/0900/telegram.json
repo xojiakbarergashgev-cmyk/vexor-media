@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-09/0900/post.png",
+  "caption": "<b>🔘 «Yuborish» emas — aniq tugma yozing</b>\n\nSaytga kirgan mijoz tugmani bosishdan oldin bir narsani bilmoqchi: «Bossam, nima bo'ladi?». «Yuborish» yoki «Batafsil» bunga javob bermaydi — mijoz ikkilanadi va ko'pincha chiqib ketadi.\n\n✅ <b>Natijani yozing</b> — «Narxni bilish», «Bepul hisob olish», «Joy band qilish»\n✅ <b>Bitta asosiy tugma</b> — bir ekranda eng muhim bitta harakat, qolganlari ikkinchi darajada\n✅ <b>Ko'zga tashlansin</b> — ajralib turadigan rang, telefonda barmoq bilan bosishga qulay o'lcham\n\nBugun saytingizni ochib, asosiy tugmani o'qing: undan mijoz nima olishini tushunsa bo'ladimi? 🤔\n\nSaytingizni birga ko'rib chiqamiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#vebsayt #biznes #vexor",
+  "parse_mode": "HTML"
+ }
+}

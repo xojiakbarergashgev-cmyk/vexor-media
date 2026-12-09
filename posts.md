@@ -124,3 +124,4 @@
 - 2026-12-08 | 09:00 rasm | Reklamani har kuni o'zgartirmang: 3 qoida (vaqt bering — katta o'zgarish algoritmni qaytadan o'rgatadi, bittadan o'zgartiring, his emas raqamga qarang: ariza soni va narxi)
 - 2026-12-08 | 13:00 video | Mijoz qo'ng'irog'ini qabul qilish: 3 qoida (biznes nomi va ism bilan salom, aniq javob + keyingi qadam, javobsiz qo'ng'iroqqa tez qayta qo'ng'iroq + CRM'ga yozish)
 - 2026-12-08 | 18:00 karusel | Xodim ketsa, mijozlar ketmasin: mijoz bazasini biznesda saqlash — 4 qoida (yozishma biznes raqami/akkauntida, har mijoz CRM'da, asosiy kirishlar egasida + xodimga kerakli huquq, ishni topshirish tartibi)
+- 2026-12-09 | 09:00 rasm | Saytdagi tugma matni: «Yuborish» emas — 3 qoida (natijani yozing: «Narxni bilish», bitta asosiy tugma, ko'zga tashlansin: rang va o'lcham)
