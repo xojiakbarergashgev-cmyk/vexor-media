@@ -125,3 +125,4 @@
 - 2026-12-08 | 13:00 video | Mijoz qo'ng'irog'ini qabul qilish: 3 qoida (biznes nomi va ism bilan salom, aniq javob + keyingi qadam, javobsiz qo'ng'iroqqa tez qayta qo'ng'iroq + CRM'ga yozish)
 - 2026-12-08 | 18:00 karusel | Xodim ketsa, mijozlar ketmasin: mijoz bazasini biznesda saqlash — 4 qoida (yozishma biznes raqami/akkauntida, har mijoz CRM'da, asosiy kirishlar egasida + xodimga kerakli huquq, ishni topshirish tartibi)
 - 2026-12-09 | 09:00 rasm | Saytdagi tugma matni: «Yuborish» emas — 3 qoida (natijani yozing: «Narxni bilish», bitta asosiy tugma, ko'zga tashlansin: rang va o'lcham)
+- 2026-12-09 | 13:00 video | Domen va hosting muddati tugasa sayt o'chadi: 3 qoida (tugash sanasini bilish + 1 oy oldin eslatma, avtomatik uzaytirish va balans/karta, hisob ishlaydigan pochtaga ulangan — eslatmalar spamda qolmasin)

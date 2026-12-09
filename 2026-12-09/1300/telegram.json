@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-09/1300/video.mp4",
+  "caption": "<b>🌐 Sayt to'satdan ochilmay qoldimi?</b>\n\nKo'pincha sabab murakkab emas: domen yoki hosting muddati tugagan. Mijoz esa bu paytda shunchaki boshqa saytga o'tib ketadi.\n\n✅ <b>Sanani biling</b> — domen va hosting qachon tugashini yozib qo'ying, 1 oy oldin eslatma qo'ying\n✅ <b>Avto-uzaytirish</b> — yoqib qo'ying va kartada yoki balansda pul borligini tekshirib turing\n✅ <b>Xabarlar yetsin</b> — hisob ishlaydigan pochtaga ulangan bo'lsin, eslatma xatlari spamda qolmasin\n\nSaytingiz va domeningizni birga tekshirib beramiz — bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#vebsayt #domen #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}
