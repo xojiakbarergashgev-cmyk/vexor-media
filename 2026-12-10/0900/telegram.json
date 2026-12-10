@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-10/0900/post.png",
+  "caption": "<b>📒 Mijozlar daftarda yoki Excel'da? CRM vaqti kelmadimi?</b>\n\nBoshida daftar yoki jadval yetadi. Lekin mijozlar ko'paygani sari ular ichida adashib qolasiz — va bu buyurtmalarni yo'qotishga olib keladi.\n\nO'zingizni tekshiring:\n✅ <b>Mijozni darrov topolmaysiz</b> — «kecha yozgandim» desa, nima so'ragani, qancha narx aytilgani esda yo'q\n✅ <b>Qayta qo'ng'iroq esdan chiqadi</b> — «ertaga bog'lanaman» deysiz, lekin eslatma yo'q\n✅ <b>Har xodimda o'z ro'yxati</b> — kim kim bilan gaplashgani, nechta ariza borligi bitta joyda ko'rinmaydi\n\nIkkitasi tanish bo'lsa — CRM'ga o'tish vaqti keldi. Unda har mijoz, yozishma va eslatma bitta joyda turadi 🙌\n\nBiznesingizga qanday CRM mos kelishini birga ko'rib chiqamiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #biznes #vexor",
+  "parse_mode": "HTML"
+ }
+}
