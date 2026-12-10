@@ -129,3 +129,4 @@
 - 2026-12-09 | 18:00 matn | Reels oxirigacha ko'rilishi uchun 5 qoida (birinchi 2–3 soniya: savol/natija, bitta video — bitta fikr, ekranga matn/subtitr, vertikal + yorug'lik va toza ovoz, oxirida aniq chaqiriq) + statistikadan saqlangan/ulashilgan videolar
 - 2026-12-10 | 09:00 rasm | Mijozlar daftarda/Excel'da? CRM'ga o'tish vaqti keldi: 3 belgi (mijozni darrov topolmaysiz, qayta qo'ng'iroq esdan chiqadi — eslatma yo'q, har xodimda o'z ro'yxati — umumiy manzara yo'q)
 - 2026-12-10 | 13:00 video | Instagram sahifani o'g'irlatmaslik: 3 qoida (ikki bosqichli kirishni yoqish, zaxira kodlarni saqlash, shubhali «bloklanadi» xatlariga parol/kod bermaslik)
+- 2026-12-10 | 18:00 karusel | Yil yakuni — raqamli hisobot: 2027 rejasidan oldin 4 savol (arizalar qayerdan keldi, bitta mijoz narxi, qaytgan mijozlar, nima ishlamadi)

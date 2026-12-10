@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-10/1800/s1.png",
+    "caption": "<b>Yil yakuni: biznesingizning raqamli hisoboti 📊</b>\n\n2027 rejasini tuzishdan oldin bir soat ajrating va o'zingizga 4 savol bering:\n\n✅ Arizalar qayerdan keldi?\n✅ Bitta mijoz necha pulga tushdi?\n✅ Mijozlar qaytib keldimi?\n✅ Nima ishlamadi?\n\nJavoblar tayyor bo'lsa — yangi yilda pul qayerga, kuch qayerga ketishini bilasiz. Batafsil — slaydlarda 👉\n\nRaqamlarni birga ko'rib, 2027 rejasini tuzishda yordam beramiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#biznes #marketing #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-10/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-10/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-10/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-10/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-10/1800/s6.png"
+   }
+  ]
+ }
+}
