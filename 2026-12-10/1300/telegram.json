@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-10/1300/video.mp4",
+  "caption": "<b>🔐 Instagram sahifangiz himoyalanganmi?</b>\n\nYillab yig'ilgan obunachilar va mijozlar bitta bosilgan havola tufayli begona qo'lga o'tib ketishi mumkin. Oldini olish esa 5 daqiqalik ish.\n\n✅ <b>Ikki bosqichli kirish</b> — sozlamalarda yoqing: paroldan tashqari kod ham so'raladi\n✅ <b>Zaxira kodlar</b> — yozib oling va xavfsiz joyda saqlang, telefon yo'qolsa kerak bo'ladi\n✅ <b>Shubhali xatlar</b> — «sahifangiz bloklanadi» degan havolaga parol kiritmang, SMS kodni hech kimga aytmang\n\nSahifangiz sozlamalarini birga ko'rib chiqamiz — bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#instagram #xavfsizlik #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}
