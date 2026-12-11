@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-11/0900/post.png",
+  "caption": "<b>📨 Hammaga bir xil xabar yubormang</b>\n\nYangi kelgan mijozga ham, 2 yildan beri xarid qilayotganga ham bir xil «aksiya!» xabari ketsa — ko'pchilik o'qimay o'chiradi. Sababi oddiy: xabar unga tegishli emas.\n\nYechim — mijozlarni guruhlash:\n✅ <b>CRM'da belgi (teg) qo'ying</b> — nima olgan, nimaga qiziqqan, har mijoz kartasida ko'rinsin\n✅ <b>Guruhga mos xabar yozing</b> — yangi mijozga tanishtiruv, doimiysiga rahmat va bonus, uzoq kelmaganiga eslatma\n✅ <b>Kamroq, lekin o'rinli</b> — kerakli odamga kerakli taklif, shunda xabaringiz spam bo'lib qolmaydi\n\nCRM'ni qanday sozlash va mijozlarni qanday guruhlashni birga ko'rib chiqamiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #mijoz #vexor",
+  "parse_mode": "HTML"
+ }
+}
