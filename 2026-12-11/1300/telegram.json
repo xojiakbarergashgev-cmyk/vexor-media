@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-11/1300/video.mp4",
+  "caption": "<b>👀 Raqobatchingiz qanday reklama beryapti?</b>\n\nTaxmin qilish shart emas — Meta Reklama kutubxonasida (Ad Library) Facebook va Instagram'dagi faol e'lonlarni bepul ko'rish mumkin.\n\n✅ <b>Kutubxonani oching</b> — mamlakatni tanlang, raqobatchi sahifasini qidiring\n✅ <b>Uzoq turgan e'lonlarga qarang</b> — har birida boshlangan sana bor; uzoq ketayotgani ko'pincha ishlayotgani uchun to'xtatilmagan\n✅ <b>Ko'chirmang</b> — taklif, narx va matnni o'rganib, o'zingizning aniqroq taklifingizni tuzing\n\nReklamangizni birga rejalashtiramiz — bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #raqobat #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}

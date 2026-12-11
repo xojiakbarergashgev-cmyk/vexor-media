@@ -131,3 +131,4 @@
 - 2026-12-10 | 13:00 video | Instagram sahifani o'g'irlatmaslik: 3 qoida (ikki bosqichli kirishni yoqish, zaxira kodlarni saqlash, shubhali «bloklanadi» xatlariga parol/kod bermaslik)
 - 2026-12-10 | 18:00 karusel | Yil yakuni — raqamli hisobot: 2027 rejasidan oldin 4 savol (arizalar qayerdan keldi, bitta mijoz narxi, qaytgan mijozlar, nima ishlamadi)
 - 2026-12-11 | 09:00 rasm | Hammaga bir xil xabar yubormang — mijozlarni guruhlash: 3 qoida (CRM'da teg: nima olgan/qiziqqan, guruhga mos xabar: yangi/doimiy/uzoq kelmagan, kamroq lekin o'rinli — spam emas)
+- 2026-12-11 | 13:00 video | Raqobatchi reklamasini ko'rish — Meta Reklama kutubxonasi (Ad Library): 3 qoida (kutubxonani ochib sahifani qidirish, uzoq turgan e'lonlarga qarash — boshlangan sana, ko'chirmaslik — o'z aniqroq taklifini tuzish)
