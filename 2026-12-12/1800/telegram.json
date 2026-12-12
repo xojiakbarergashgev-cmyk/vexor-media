@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-12/1800/s1.png",
+    "caption": "<b>Yangi mijoz qidirishdan oldin — bor mijozga to'g'ri taklif 🛍</b>\n\nMijoz allaqachon sizni tanladi. Endi unga kerakli qo'shimcha narsani to'g'ri taklif qilish qoldi. 4 qoida:\n\n✅ Mos narsani taklif qiling — faqat xaridga bog'liq\n✅ Bitta taklif, to'g'ri paytda — to'lovdan oldin\n✅ Narx ochiq, bosim yo'q — «yo'q» desa, qayta so'ramang\n✅ CRM'da yozib boring — keyingi taklif tarixga tayansin\n\nBatafsil — slaydlarda 👉\n\nSaytingiz, botingiz yoki CRM'ingizga qo'shimcha taklif bosqichini qo'shishda yordam beramiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#sotuv #biznes #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-12/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-12/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-12/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-12/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-12/1800/s6.png"
+   }
+  ]
+ }
+}
