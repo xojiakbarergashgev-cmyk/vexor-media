@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-12/1300/video.mp4",
+  "caption": "<b>🐢 Saytingiz sekin ochiladimi?</b>\n\nKo'pincha aybdor — og'ir rasmlar. Mijoz kutib o'tirmaydi: sahifa ochilguncha orqaga qaytib, raqobatchiga kirib ketadi.\n\n✅ <b>Rasmni kichraytiring</b> — telefondagi katta rasmni o'zicha yuklamang, ekranga kerakli o'lchamga tushiring\n✅ <b>WebP formatini ishlating</b> — odatda JPG'dan yengilroq, sifat farqi deyarli sezilmaydi\n✅ <b>Tezlikni tekshiring</b> — Google PageSpeed Insights'ga sayt manzilini kiriting, qaysi rasm og'irligini ko'rsatadi\n\nSaytingizni birga ko'rib chiqamiz — bepul konsultatsiya uchun yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#veb_sayt #sayt_tezligi #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true
+ }
+}

@@ -134,3 +134,4 @@
 - 2026-12-11 | 13:00 video | Raqobatchi reklamasini ko'rish — Meta Reklama kutubxonasi (Ad Library): 3 qoida (kutubxonani ochib sahifani qidirish, uzoq turgan e'lonlarga qarash — boshlangan sana, ko'chirmaslik — o'z aniqroq taklifini tuzish)
 - 2026-12-11 | 18:00 matn | Bayram kunlari ish tartibi — mijozni oldindan ogohlantirish: 5 qoida (aniq sanalar, xarita/Instagram/Telegram/saytda bir xil yangilash, avtojavob, buyurtma/yetkazishning oxirgi sanasi, bayramdan keyin arizalarga birinchi javob — CRM)
 - 2026-12-12 | 09:00 rasm | Obunachi sotib olmang (nakrutka): 3 sabab (xarid qilmaydi, faollik tushadi — postlar kamroq ko'rsatiladi, ishonch yo'qoladi) + o'rniga foydali kontent va to'g'ri auditoriyaga target
+- 2026-12-12 | 13:00 video | Sayt sekin ochilsa — og'ir rasmlar: 3 qoida (rasmni kerakli o'lchamga kichraytirish, WebP formati, Google PageSpeed Insights bilan tekshirish)
