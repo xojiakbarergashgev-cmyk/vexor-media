@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-12/0900/post.png",
+  "caption": "<b>👥 Obunachi sotib olmang</b>\n\nSahifada 10 ming obunachi bo'lsa ham, direktga bitta ariza kelmasa — undan foyda yo'q. Biznes uchun obunachi soni emas, ariza va xaridor soni muhim.\n\nSotib olingan (soxta) obunachi nega zarar:\n✅ <b>Ular xarid qilmaydi</b> — bular bot yoki sizga umuman qiziqmagan odamlar\n✅ <b>Faollik tushadi</b> — obunachi ko'p, layk va izoh kam bo'lsa, postlaringiz kamroq odamga ko'rsatiladi\n✅ <b>Ishonch yo'qoladi</b> — katta raqam va 5 ta layk: mijoz buni darrov sezadi\n\nO'rniga: mijozingizga foydali kontent va aynan sizning auditoriyangizga target reklama. Sekinroq, lekin har obunachi — haqiqiy odam.\n\nSahifangizni qanday o'stirishni birga ko'rib chiqamiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#SMM #instagram #vexor",
+  "parse_mode": "HTML"
+ }
+}

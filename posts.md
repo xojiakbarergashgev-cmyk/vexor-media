@@ -133,3 +133,4 @@
 - 2026-12-11 | 09:00 rasm | Hammaga bir xil xabar yubormang — mijozlarni guruhlash: 3 qoida (CRM'da teg: nima olgan/qiziqqan, guruhga mos xabar: yangi/doimiy/uzoq kelmagan, kamroq lekin o'rinli — spam emas)
 - 2026-12-11 | 13:00 video | Raqobatchi reklamasini ko'rish — Meta Reklama kutubxonasi (Ad Library): 3 qoida (kutubxonani ochib sahifani qidirish, uzoq turgan e'lonlarga qarash — boshlangan sana, ko'chirmaslik — o'z aniqroq taklifini tuzish)
 - 2026-12-11 | 18:00 matn | Bayram kunlari ish tartibi — mijozni oldindan ogohlantirish: 5 qoida (aniq sanalar, xarita/Instagram/Telegram/saytda bir xil yangilash, avtojavob, buyurtma/yetkazishning oxirgi sanasi, bayramdan keyin arizalarga birinchi javob — CRM)
+- 2026-12-12 | 09:00 rasm | Obunachi sotib olmang (nakrutka): 3 sabab (xarid qilmaydi, faollik tushadi — postlar kamroq ko'rsatiladi, ishonch yo'qoladi) + o'rniga foydali kontent va to'g'ri auditoriyaga target
