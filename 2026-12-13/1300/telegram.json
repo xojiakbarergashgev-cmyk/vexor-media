@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-13/1300/video.mp4",
+  "caption": "<b>🔗 Havola ochilmadi — mijoz ketdi</b>\n\nMijoz Instagram'dan saytga o'tdi, tugmani bosdi… va «Sahifa topilmadi». Ko'pchilik qaytib urinmaydi. Buning oldini olish uchun 3 qoida:\n\n✅ <b>Oyda bir marta tekshiring</b> — menyu, tugmalar va Instagram'dagi havolani o'zingiz bosib ko'ring\n✅ <b>404 sahifa yo'l ko'rsatsin</b> — «Sahifa topilmadi» yonida bosh sahifa va aloqa tugmasi bo'lsin\n✅ <b>Manzil o'zgarsa — yo'naltiring</b> — eski havolani 301 yo'naltirish bilan yangi sahifaga ulang\n\nSaytingizni ko'rib chiqib, nima ishlamayotganini aytib beramiz — bepul konsultatsiya.\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#veb_sayt #biznes #vexoruz",
+  "parse_mode": "HTML",
+  "width": 1080,
+  "height": 1920,
+  "supports_streaming": true
+ }
+}
