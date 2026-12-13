@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-13/0900/post.png",
+  "caption": "<b>🛒 Mijoz savatga soldi, lekin to'lamadi?</b>\n\nBu yo'qotilgan mijoz emas — u shunchaki chalg'igan yoki nimadir to'xtatgan. Qaytarish uchun 3 qoida:\n\n✅ <b>Kontaktni erta so'rang</b> — telefon yoki Telegram birinchi qadamda, to'lovdan oldin\n✅ <b>Bir marta eslating</b> — o'sha kuni, samimiy: «Buyurtmangiz savatda turibdi, yordam kerakmi?»\n✅ <b>To'siqni olib tashlang</b> — yetkazish narxi va muddati savatdayoq ko'rinib tursin\n\nOnlayn do'koningizda savat, eslatma va CRM'ni birga sozlab beramiz. Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#onlaynsavdo #veb_sayt #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
