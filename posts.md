@@ -138,3 +138,4 @@
 - 2026-12-12 | 18:00 karusel | Qo'shimcha sotuv (upsell) — o'rtacha chekni oshirish: 4 qoida (xaridga mos taklif, bitta taklif to'lovdan oldin, narx ochiq — bosimsiz, CRM'da xarid tarixi asosida keyingi taklif)
 - 2026-12-13 | 09:00 rasm | Savatda qolgan buyurtmani qaytarish (onlayn do'kon): 3 qoida (kontaktni erta so'rash — to'lovdan oldin, o'sha kuni bir marta xushmuomala eslatma, yetkazish narxi/muddati savatda ko'rinsin)
 - 2026-12-13 | 13:00 video | Saytdagi singan havolalar va 404 sahifa: 3 qoida (oyda bir marta havolalarni bosib tekshirish — menyu, tugmalar, Instagram havolasi; 404 sahifada bosh sahifa va aloqa tugmasi; manzil o'zgarsa 301 yo'naltirish)
+- 2026-12-13 | 18:00 matn | «Narxi direktda» yozmang — narxni ochiq ko'rsatish: 5 qoida («...dan boshlab», nima kiradi/kirmaydi, narx nimaga qarab o'zgaradi + qaysi ma'lumot kerak, hamma joyda bitta narx — sayt/aktual/qadalgan post, narxdan keyin keyingi qadam)
