@@ -136,3 +136,4 @@
 - 2026-12-12 | 09:00 rasm | Obunachi sotib olmang (nakrutka): 3 sabab (xarid qilmaydi, faollik tushadi — postlar kamroq ko'rsatiladi, ishonch yo'qoladi) + o'rniga foydali kontent va to'g'ri auditoriyaga target
 - 2026-12-12 | 13:00 video | Sayt sekin ochilsa — og'ir rasmlar: 3 qoida (rasmni kerakli o'lchamga kichraytirish, WebP formati, Google PageSpeed Insights bilan tekshirish)
 - 2026-12-12 | 18:00 karusel | Qo'shimcha sotuv (upsell) — o'rtacha chekni oshirish: 4 qoida (xaridga mos taklif, bitta taklif to'lovdan oldin, narx ochiq — bosimsiz, CRM'da xarid tarixi asosida keyingi taklif)
+- 2026-12-13 | 09:00 rasm | Savatda qolgan buyurtmani qaytarish (onlayn do'kon): 3 qoida (kontaktni erta so'rash — to'lovdan oldin, o'sha kuni bir marta xushmuomala eslatma, yetkazish narxi/muddati savatda ko'rinsin)
