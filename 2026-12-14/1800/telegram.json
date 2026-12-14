@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-14/1800/s1.png",
+    "caption": "<b>Mijoz to'lay olmasa — buyurtma yo'qoladi 💳</b>\n\nMijoz tayyor, mahsulot tanlandi. Lekin to'lov qiyin bo'lsa — «keyin to'layman» deydi va qaytmaydi. Saytdagi onlayn to'lov uchun 4 qoida:\n\n✅ Mijozga qulay usullar — Click, Payme, karta\n✅ Summa oldindan aniq — yetkazish va shartlar bilan\n✅ To'lovdan keyin darhol tasdiq va keyingi qadam\n✅ Har to'lov avtomatik CRM'ga tushsin\n\nBatafsil — slaydlarda 👉\n\nSaytingizga onlayn to'lovni ulab, buyurtma va CRM bilan bog'lashda yordam beramiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#onlaynto'lov #veb_sayt #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-14/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-14/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-14/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-14/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-14/1800/s6.png"
+   }
+  ]
+ }
+}
