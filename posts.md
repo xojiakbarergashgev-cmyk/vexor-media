@@ -140,3 +140,4 @@
 - 2026-12-13 | 13:00 video | Saytdagi singan havolalar va 404 sahifa: 3 qoida (oyda bir marta havolalarni bosib tekshirish — menyu, tugmalar, Instagram havolasi; 404 sahifada bosh sahifa va aloqa tugmasi; manzil o'zgarsa 301 yo'naltirish)
 - 2026-12-13 | 18:00 matn | «Narxi direktda» yozmang — narxni ochiq ko'rsatish: 5 qoida («...dan boshlab», nima kiradi/kirmaydi, narx nimaga qarab o'zgaradi + qaysi ma'lumot kerak, hamma joyda bitta narx — sayt/aktual/qadalgan post, narxdan keyin keyingi qadam)
 - 2026-12-14 | 09:00 rasm | Mijoz sotib olmadi — sababini so'rang: 3 qoida (bitta oddiy savol: narx/muddat/boshqa, bosimsiz — tinglash va rahmat, sababni CRM'ga yozib oyda sanash — eng ko'p takrorlanganini tuzatish)
+- 2026-12-14 | 13:00 video | Sotuvdan keyin mijozni unutmang (follow-up): 3 qoida (1–3 kunda rahmat + «Hammasi yaxshimi?», muammo bo'lsa tez hal qilish, CRM'da keyingi murojaat sanasi va eslatma)
