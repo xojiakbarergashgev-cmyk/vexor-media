@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-14/0900/post.png",
+  "caption": "<b>🤔 Mijoz sotib olmadi? Sababini so'rang</b>\n\n«Yo'q» degan mijoz ham sizga eng qimmatli ma'lumotni bera oladi — nima to'sqinlik qilganini. Faqat so'rash kerak:\n\n✅ <b>Bitta oddiy savol</b> — «Nima to'g'ri kelmadi: narx, muddat yoki boshqa narsa?»\n✅ <b>Bosimsiz</b> — ishontirishga urinmang, tinglang va javob uchun rahmat ayting\n✅ <b>Sababni CRM'ga yozing</b> — oy oxirida sanang: eng ko'p takrorlangan sabab — birinchi tuzatiladigan narsa\n\nArizalar va rad sabablari bitta joyda turadigan CRM'ni sozlab beramiz. Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #sotuv #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
