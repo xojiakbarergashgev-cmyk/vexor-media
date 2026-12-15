@@ -1,0 +1,12 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-15/1300/video.mp4",
+  "caption": "<b>«Reklama qilish» tugmasi yetarlimi? 🎯</b>\n\nInstagram'da postni bir bosishda reklama qilsa bo'ladi. Lekin maqsadga qarab yo'lni tanlash kerak:\n\n✅ Tez sinov — yaxshi ketgan postni ko'proq odamga ko'rsatish: tugma bilan\n✅ Sayt, lid forma, bir nechta variant, aniq auditoriya kerak bo'lsa — Reklamalar menejeri (Ads Manager)\n✅ Har ikkisida ham maqsadga xabar yoki ariza tanlang — layk sotuv emas\n\nTarget reklamani to'g'ri sozlashda yordam beramiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #instagram #biznes",
+  "parse_mode": "HTML",
+  "width": 1080,
+  "height": 1920,
+  "duration": 17,
+  "supports_streaming": true
+ }
+}

@@ -143,3 +143,4 @@
 - 2026-12-14 | 13:00 video | Sotuvdan keyin mijozni unutmang (follow-up): 3 qoida (1–3 kunda rahmat + «Hammasi yaxshimi?», muammo bo'lsa tez hal qilish, CRM'da keyingi murojaat sanasi va eslatma)
 - 2026-12-14 | 18:00 karusel | Saytga onlayn to'lov qo'shish: 4 qoida (mijozga qulay usullar — Click/Payme/karta, summa oldindan aniq — yetkazish va qaytarish sharti, to'lovdan keyin darhol tasdiq + keyingi qadam, har to'lov avtomatik CRM'ga)
 - 2026-12-15 | 09:00 rasm | Mijoz ma'lumotini himoya qilish: 3 qoida (raqam/manzilni guruh chat yoki ochiq jadvalda tarqatmaslik, CRM'da faqat kerakli kirish + ketgan xodim kirishini yopish, xabarnoma faqat roziligi borlarga + oson obunadan chiqish)
+- 2026-12-15 | 13:00 video | «Reklama qilish» (Boost) tugmasi yoki Ads Manager: 3 qoida (tez sinov — tugma, sayt/lid forma/variantlar/aniq auditoriya — Reklamalar menejeri, maqsad — xabar yoki ariza, layk emas)
