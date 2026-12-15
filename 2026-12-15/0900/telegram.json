@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-15/0900/post.png",
+  "caption": "<b>🔐 Mijoz ma'lumoti — sizga bildirilgan ishonch</b>\n\nMijoz raqamini, manzilini qoldirdimi — demak sizga ishondi. Shu ishonchni asrash oson:\n\n✅ <b>Guruhlarda tarqatmang</b> — raqam va manzil umumiy chat yoki hammaga ochiq jadvalda turmasin\n✅ <b>Faqat kerakli kirish</b> — CRM'da har xodim o'z ishiga kerakli ma'lumotni ko'rsin, xodim ketsa kirishi yopilsin\n✅ <b>Rozilik va «chiqish»</b> — aksiya xabarlarini roziligi borlarga yuboring, obunadan chiqishni ham oson qiling\n\nMijozlar bazasi tartibli va himoyalangan CRM'ni sozlab beramiz. Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #mijozlar #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
