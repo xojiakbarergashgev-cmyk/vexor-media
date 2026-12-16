@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-16/1800/s1.png",
+    "caption": "<b>Sayt kutgandek chiqishi uchun — oldin 4 savol 📝</b>\n\nKo'pincha sayt «boshqacha tasavvur qilgandim» bilan tugaydi. Sabab — vazifa oldindan aniq yozilmagan. Buyurtma berishdan oldin shu savollarga javob yozing:\n\n✅ Sayt nima qilishi kerak — ariza, sotuv yoki yozilish?\n✅ Mijozingiz kim va saytda nimani qidiradi?\n✅ Materiallar tayyormi — logotip, rasmlar, narxlar, matnlar?\n✅ Qaysi saytlar yoqadi va aynan nimasi?\n\nBatafsil — slaydlarda 👉\n\nJavoblarni birga ko'rib chiqib, saytingiz tuzilmasini aniqlaymiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#veb_sayt #tadbirkor #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-16/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-16/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-16/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-16/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-16/1800/s6.png"
+   }
+  ]
+ }
+}
