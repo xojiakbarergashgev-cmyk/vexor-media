@@ -1,0 +1,12 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-16/1300/video.mp4",
+  "caption": "<b>Reklamani har kuni o'zgartirasizmi? 🎯</b>\n\nShoshilmang — reklama yaxshi ishlashi uchun unga vaqt kerak:\n\n✅ Birinchi kunlarda katta o'zgarish qilmang — reklama mos odamlarni o'rganayotgan bo'ladi\n✅ Bir vaqtda faqat bitta narsani o'zgartiring: matn, rasm yoki auditoriya\n✅ Natija yaxshi bo'lsa, byudjetni birdan emas, asta oshiring\n\nTarget reklamani to'g'ri sozlashda yordam beramiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #instagram #biznes",
+  "parse_mode": "HTML",
+  "width": 1080,
+  "height": 1920,
+  "duration": 17,
+  "supports_streaming": true
+ }
+}
