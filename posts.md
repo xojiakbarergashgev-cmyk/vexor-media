@@ -146,3 +146,4 @@
 - 2026-12-15 | 13:00 video | «Reklama qilish» (Boost) tugmasi yoki Ads Manager: 3 qoida (tez sinov — tugma, sayt/lid forma/variantlar/aniq auditoriya — Reklamalar menejeri, maqsad — xabar yoki ariza, layk emas)
 - 2026-12-15 | 18:00 matn | Narxni oshirish — mijozni yo'qotmasdan: 5 qoida (2–4 hafta oldin ogohlantirish, qisqa halol sabab, qiymatni eslatish, doimiy mijozlarga eski narxda muddat, hamma joyda bir kunda yangilash — sayt/aktual/xarita/CRM) + keyin arizalar va e'tirozlarni kuzatish
 - 2026-12-16 | 09:00 rasm | Sayt manzili (domen) tanlash: 3 qoida (qisqa va oson aytiladigan, chalkash belgilarsiz — tire/raqam/sh-ch, domen va kirish biznes egasi nomida)
+- 2026-12-16 | 13:00 video | Reklamani har kuni o'zgartirmang (o'rganish davri): 3 qoida (birinchi kunlarda katta o'zgarish qilmaslik, bir vaqtda bitta narsani o'zgartirish — matn/rasm/auditoriya, byudjetni asta oshirish)
