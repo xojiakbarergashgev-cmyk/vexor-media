@@ -149,3 +149,4 @@
 - 2026-12-16 | 13:00 video | Reklamani har kuni o'zgartirmang (o'rganish davri): 3 qoida (birinchi kunlarda katta o'zgarish qilmaslik, bir vaqtda bitta narsani o'zgartirish — matn/rasm/auditoriya, byudjetni asta oshirish)
 - 2026-12-16 | 18:00 karusel | Sayt buyurtma qilishdan oldin brif — 4 savol (sayt maqsadi: ariza/sotuv/yozilish, mijoz kim va nimani qidiradi, materiallar tayyor — logotip/rasm/narx/matn, yoqqan-yoqmagan 2–3 sayt + sababi)
 - 2026-12-17 | 09:00 rasm | Profil rasmi (avatar) kichik doirada ham tanilsin: 3 qoida (kichik o'lchamda tekshirish — mayda yozuvsiz, logotip markazda + oddiy kontrast fon, hamma joyda bir xil — Instagram/Telegram/xarita/sayt)
+- 2026-12-17 | 13:00 video | Yozishmada sotuv skripti: 3 qoida (biznes nomi bilan salom + bitta aniqlovchi savol, ehtiyojga mos taklif — narx va nima kirishi, yozishmani keyingi qadam savoli bilan tugatish)
