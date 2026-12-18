@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-18/1800/s1.png",
+    "caption": "<b>Yangi menejer birinchi haftadanoq to'g'ri ishlasin 👥</b>\n\nYangi xodim kelsa, ko'pincha birinchi haftalar savol-javob va xatolar bilan o'tadi. Mijoz esa buni darrov sezadi. Shu 4 qoida ishni ancha osonlashtiradi:\n\n✅ Narxlar, xizmatlar va tayyor javoblar — bitta yozma qo'llanmada\n✅ CRM'da har kimga o'z logini va faqat kerakli huquq\n✅ Birinchi hafta yozishma va qo'ng'iroqlarni birga ko'rib chiqish\n✅ Har ariza uchun mas'ul va muddat — CRM'da\n\nBatafsil — slaydlarda 👉\n\nCRM va jamoa ishini biznesingizga moslab sozlashni birga ko'rib chiqamiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #tadbirkor #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-18/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-18/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-18/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-18/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-18/1800/s6.png"
+   }
+  ]
+ }
+}
