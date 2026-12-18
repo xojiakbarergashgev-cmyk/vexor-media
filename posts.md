@@ -152,3 +152,4 @@
 - 2026-12-17 | 13:00 video | Yozishmada sotuv skripti: 3 qoida (biznes nomi bilan salom + bitta aniqlovchi savol, ehtiyojga mos taklif — narx va nima kirishi, yozishmani keyingi qadam savoli bilan tugatish)
 - 2026-12-17 | 18:00 matn | Mahsulotni telefonda suratga olish: 5 qoida (kun yorug'i — deraza yonida, chaqnoqsiz; oddiy toza fon; linzani artish va qimirlatmaslik; haqiqiy ko'rinish — ortiqcha filtrsiz, o'lcham uchun qo'lda; bitta uslub + 3–4 rakurs)
 - 2026-12-18 | 09:00 rasm | Google qidiruv reklamasi — mijoz o'zi qidiradi: 3 qoida (aniq so'zlar: xizmat + joy, keraksiz so'zlarni chiqarish — bepul/o'qish/vakansiya, mos sahifa + qo'ng'iroq tugmasi)
+- 2026-12-18 | 13:00 video | Instagram jonli efir (Live): 3 qoida (sana/vaqt/mavzuni 1–2 kun oldin Stories'da e'lon qilish, bitta mavzu + izohdagi savollarga ism bilan javob, eng foydali qismini qisqa Reels yoki aktualga joylash)
