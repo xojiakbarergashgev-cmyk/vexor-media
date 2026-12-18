@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-18/0900/post.png",
+  "caption": "<b>🔍 Google reklama: mijoz sizni o'zi qidiradi</b>\n\nInstagram'da reklama odamga lenta aylantirayotganda chiqadi. Google'da esa odam xizmatni o'zi qidirayotgan paytda — ya'ni ehtiyoj allaqachon bor. To'g'ri sozlash uchun 3 qoida:\n\n✅ <b>Mijoz so'zlarini tanlang</b> — «konditsioner ustasi Chilonzor» kabi aniq xizmat + joy, «konditsioner» kabi umumiy so'z emas\n✅ <b>Keraksiz so'zlarni chiqaring</b> — «bepul», «o'qish», «vakansiya» qidirganlarga pulingiz ketmasin\n✅ <b>Mos sahifaga yuboring</b> — odam qidirgan xizmat sahifasi va bir bosishda qo'ng'iroq tugmasi\n\nBiznesingizga Google reklama mosmi — birga ko'rib chiqamiz. Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#target #googleads #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
