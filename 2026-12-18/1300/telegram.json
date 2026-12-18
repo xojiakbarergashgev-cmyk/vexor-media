@@ -1,0 +1,12 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-18/1300/video.mp4",
+  "caption": "<b>Jonli efirdan qo'rqmang 🎥</b>\n\nLive — mijoz sizni tirik holda ko'radigan va savolini to'g'ridan-to'g'ri bera oladigan joy. Boshlash uchun 3 ta oddiy qoida:\n\n✅ Sana, vaqt va mavzuni 1–2 kun oldin Stories'da e'lon qiling\n✅ Bitta mavzu tanlang va izohdagi savollarga ism bilan javob bering\n✅ Efirning eng foydali qismini qisqa Reels yoki aktualga joylang\n\nInstagram kontent rejasini birga tuzamiz — konsultatsiya bepul 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#instagram #smm #biznes",
+  "parse_mode": "HTML",
+  "width": 1080,
+  "height": 1920,
+  "duration": 17,
+  "supports_streaming": true
+ }
+}
