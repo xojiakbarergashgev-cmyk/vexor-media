@@ -155,3 +155,4 @@
 - 2026-12-18 | 13:00 video | Instagram jonli efir (Live): 3 qoida (sana/vaqt/mavzuni 1–2 kun oldin Stories'da e'lon qilish, bitta mavzu + izohdagi savollarga ism bilan javob, eng foydali qismini qisqa Reels yoki aktualga joylash)
 - 2026-12-18 | 18:00 karusel | Yangi xodimni (menejer) ishga qo'shish — raqamli onboarding: 4 qoida (yozma qo'llanma: narx/xizmat/tayyor javoblar, CRM'da shaxsiy login + kerakli huquq — umumiy parol emas, birinchi hafta yozishma/qo'ng'iroqlarni birga ko'rish, har arizaga mas'ul va muddat CRM'da)
 - 2026-12-19 | 09:00 rasm | Saytingizga kim kiradi va nega ketadi? Analytics/Metrika: 3 savol (qayerdan keldi — manba, qaysi sahifada chiqib ketdi, tugma bosildimi — «Qo'ng'iroq»/«Ariza» maqsad qilib sanash)
+- 2026-12-19 | 13:00 video | Saytdan ariza keldi — ko'rdingizmi? 3 qoida (har ariza darhol Telegram'ga avtomatik xabar: ism/telefon/xizmat, avtomatik CRM'ga ham — yo'qolmaydi, mas'ul xodim + javob berilmasa CRM eslatmasi)
