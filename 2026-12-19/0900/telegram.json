@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-19/0900/post.png",
+  "caption": "<b>📊 Saytingizga kim kiradi va nega ketadi?</b>\n\nSayt bor, lekin ariza kam bo'lsa — sababini taxmin qilmang. Google Analytics yoki Yandex Metrika'ni ulang va har oy 3 savolga javob toping:\n\n✅ <b>Qayerdan keldi?</b> — Instagram, Google, Telegram: qaysi manba ko'proq ariza beryapti, kuchni o'shanga qarating\n✅ <b>Qaysi sahifada ketdi?</b> — odamlar eng ko'p chiqib ketayotgan sahifa birinchi tuzatiladigan joy\n✅ <b>Tugmani bosdimi?</b> — «Qo'ng'iroq» va «Ariza» tugmalarini maqsad qilib belgilang, har oy sonini solishtiring\n\nStatistikani ulab, birga o'qib beramiz. Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#sayt #analitika #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
