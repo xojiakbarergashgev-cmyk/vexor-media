@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-20/1300/video.mp4",
+  "caption": "<b>Direct'ga yozmoqchi edi… lekin nima deb boshlashni bilmadi 🤔</b>\n\nKo'p mijoz birinchi xabarni yozishga qiynaladi va shunchaki chiqib ketadi. Instagram Direct'dagi tayyor savollar shu muammoni hal qiladi:\n\n1️⃣ 3–4 ta savol qo'shing: narx, buyurtma tartibi, manzil\n2️⃣ Har biriga qisqa javob + keyingi qadam: «Ismingiz va raqamingizni qoldirasizmi?»\n3️⃣ Narx yoki manzil o'zgarsa — javoblarni o'sha kuni yangilang\n\nInstagram, Direct va CRM'ni birga sozlab beramiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#instagram #smm #biznes",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
