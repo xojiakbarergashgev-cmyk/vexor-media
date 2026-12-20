@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-20/1800/s1.png",
+    "caption": "<b>Telegram kanalingizga obunachi yig'ish — reklamasiz 4 yo'l 📢</b>\n\nMijozlaringiz allaqachon bor: do'konga kiradi, Instagram'da yozadi, saytga kiradi. Faqat kanal haqida bilishmaydi. Buni tuzatish uchun pul emas, tartib kerak:\n\n✅ Kanal havolasi bio, sayt, xarita profili va avtojavobda\n✅ Har xaridda eslatish — chek, qadoq yoki kassa yonida QR\n✅ Obuna bo'lishga aniq sabab — kanalda nima bor?\n✅ Har manbaga alohida taklif havolasi — qaysi yo'l ishlayotgani ko'rinadi\n\nBatafsil — slaydlarda 👉\n\nKanal, Instagram va saytni bir tizimga ulashni birga ko'rib chiqamiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#telegram #SMM #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-20/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-20/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-20/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-20/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-20/1800/s6.png"
+   }
+  ]
+ }
+}
