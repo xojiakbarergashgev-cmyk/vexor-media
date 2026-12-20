@@ -157,3 +157,4 @@
 - 2026-12-19 | 09:00 rasm | Saytingizga kim kiradi va nega ketadi? Analytics/Metrika: 3 savol (qayerdan keldi — manba, qaysi sahifada chiqib ketdi, tugma bosildimi — «Qo'ng'iroq»/«Ariza» maqsad qilib sanash)
 - 2026-12-19 | 13:00 video | Saytdan ariza keldi — ko'rdingizmi? 3 qoida (har ariza darhol Telegram'ga avtomatik xabar: ism/telefon/xizmat, avtomatik CRM'ga ham — yo'qolmaydi, mas'ul xodim + javob berilmasa CRM eslatmasi)
 - 2026-12-19 | 18:00 matn | Sayt tayyor — ishga tushirishdan oldin 5 tekshiruv: har tugma va formani sinash (sinov ariza), telefon va kompyuterda ko'rish, matn/narx/kontaktlar dolzarb + shablon matn qolmagan, havola ulashilganda sarlavha/rasm/favicon, domen/hosting/admin kirishlari egasi nomida
+- 2026-12-20 | 09:00 rasm | Bitta video — 3 platforma (Reels, TikTok, YouTube Shorts): 3 qoida (vertikal 9:16 + subtitr — ovozsiz ham tushunarli, boshqa ilova logosisiz asl fayl, har platformaga o'z sarlavha/xeshteg)

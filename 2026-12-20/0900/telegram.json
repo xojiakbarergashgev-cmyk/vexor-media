@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-20/0900/post.png",
+  "caption": "<b>🎬 Bitta video — 3 platforma</b>\n\nReels uchun video oldingizmi? Uni TikTok va YouTube Shorts'ga ham joylang — qo'shimcha xarajatsiz yangi tomoshabinlar. Faqat 3 qoidaga amal qiling:\n\n✅ <b>Vertikal 9:16 + subtitr</b> — ovozsiz ko'rilganda ham gap tushunarli bo'lsin\n✅ <b>Belgisiz (logosiz) fayl</b> — boshqa ilova logosi bilan yuklamang, asl videoni saqlab, o'shani joylang\n✅ <b>Har joyga o'z matni</b> — sarlavha va xeshteglarni har platformaga alohida yozing\n\nQaysi platforma sizning mijozingizga mos — birga aniqlaymiz. Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#smm #reels #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
