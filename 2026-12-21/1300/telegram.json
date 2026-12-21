@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-21/1300/video.mp4",
+  "caption": "<b>📸 Mijoz rasm yubordimi? Bu — eng ishonchli kontent</b>\n\nMijoz o'zi olgan rasm yoki video reklamadan ko'ra tabiiyroq ko'rinadi. Faqat to'g'ri ishlating:\n\n1️⃣ <b>Avval ruxsat so'rang</b> — yuz va ism faqat roziligi bilan\n2️⃣ <b>Mijozni belgilang</b> — post yoki Stories'da @ bilan, rahmat ayting\n3️⃣ <b>Aktualga saqlang</b> — «Mijozlarimiz» bo'limida yangi mijoz hammasini bir joyda ko'radi\n\nInstagram sahifangizni birga tartibga keltiramiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#SMM #instagram #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
