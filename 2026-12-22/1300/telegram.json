@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-22/1300/video.mp4",
+  "caption": "<b>🗓 Har kuni post joylashga vaqt yo'qmi?</b>\n\nPostni chiqish paytida emas — oldindan tayyorlang:\n\n1️⃣ <b>Telegram</b> — yuborish tugmasini bosib turing → «Rejalashtirish», kun va vaqtni tanlang\n2️⃣ <b>Instagram</b> — Meta Business Suite yoki ilovaning o'zida postni kerakli vaqtga belgilang\n3️⃣ <b>Bitta kun — butun hafta</b> — haftada 1–2 soat ajratib, matn va rasmlarni birdan tayyorlang\n\nKanal o'z vaqtida ishlaydi, siz esa mijozlar bilan bandsiz 🙂\n\nKontent rejasini birga tuzamiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#SMM #kontent #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
