@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-22/0900/post.png",
+  "caption": "<b>📲 Mijozga SMS: spam emas, eslatma bo'lsin</b>\n\nEski mijozni qaytarish yangisini topishdan osonroq. Oddiy SMS ham bunga yordam beradi — lekin to'g'ri yozilsa. 3 qoida:\n\n✅ <b>Faqat roziligi borlarga</b> — ism bilan murojaat qiling, bazangiz yoki CRM'dan\n✅ <b>Qisqa yozing</b> — biznes nomi + bitta taklif + aniq muddat. Ortiqcha gap kerak emas\n✅ <b>Kam, lekin o'z vaqtida</b> — kunduzi yuboring, har kuni emas. Har SMS'da qo'ng'iroq raqami yoki havola bo'lsin\n\nMijozlar bazasini CRM'ga yig'ib, xabarnomani avtomatlashtirmoqchimisiz? Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#sms #crm #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
