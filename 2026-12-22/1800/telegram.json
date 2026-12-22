@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-22/1800/s1.png",
+    "caption": "<b>Post uchun g'oya tugadimi? Ular mijozlaringizda 💡</b>\n\n«Bugun nima joylasak?» — tanish savol, to'g'rimi? Aslida g'oyani o'ylab topish shart emas. Mijozlar har kuni o'zi aytib turibdi:\n\n✅ Direkt va qo'ng'iroqdagi savollar — narx, muddat, yetkazish\n✅ Shubha va e'tirozlar — «qimmat emasmi?», «sifati qanday?»\n✅ Ish jarayoni — parda ortidan oddiy telefon videosi\n✅ Sohangizdagi noto'g'ri tushunchalar — qanday tanlash kerak\n\nMaslahat: kelgan har savolni bitta joyga yozib boring. Hafta oxirida kontent rejangiz tayyor bo'ladi.\n\nBatafsil — slaydlarda 👉\n\nKontent, Instagram va saytni bir tizimga solishni birga ko'rib chiqamiz. <b>Bepul konsultatsiya</b> uchun yozing 👇\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#SMM #kontent #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-22/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-22/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-22/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-22/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-22/1800/s6.png"
+   }
+  ]
+ }
+}
