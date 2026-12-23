@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-23/0900/post.png",
+  "caption": "<b>🎁 Bepul foyda bering — mijoz o'zi yozadi</b>\n\nHamma ham darrov sotib olmaydi. Lekin foydali narsani bepul olish uchun ko'pchilik kontaktini qoldiradi. Buni «lid magnit» deyishadi. 3 qoida:\n\n✅ <b>Kichik, lekin haqiqatan foydali</b> — chek-list, narxlar ro'yxati yoki qisqa qo'llanma. 5 daqiqada o'qiladigan bo'lsin\n✅ <b>Oddiy so'rang</b> — faqat ism va telefon yoki Telegram botga obuna. Nima uchun kerakligini ochiq yozing\n✅ <b>Keyin unutmang</b> — 1–2 kun ichida shaxsiy xabar yozing: yoqdimi, savol bormi? Har kontaktni CRM'ga eslatma bilan kiriting\n\nSayt, bot yoki CRM orqali kontakt yig'ishni sozlamoqchimisiz? Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#marketing #crm #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
