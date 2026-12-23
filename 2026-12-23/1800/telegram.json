@@ -1,0 +1,8 @@
+{
+ "method": "sendMessage",
+ "payload": {
+  "chat_id": "@vexor_uz",
+  "parse_mode": "HTML",
+  "text": "<b>🤖 Postni AI bilan yozasizmi? O'z ovozingizni yo'qotmang</b>\n\nChatGPT kabi AI yordamchilar post, e'lon va javob yozishni tezlashtiradi. Lekin ko'p sahifalarda bir xil, «robot» yozgandek matnlar paydo bo'lyapti — mijoz buni darrov sezadi.\n\nAI'dan foydali ishlatish uchun 5 qoida:\n\n<b>1. Aniq topshiriq bering</b>\n«Post yoz» emas: nima sotasiz, kim uchun, narx va shart, qanday ohangda. Biznesingiz haqida qancha aniq yozsangiz, natija shuncha yaxshi.\n\n<b>2. Faktlarni o'zingiz tekshiring</b>\nAI narx, muddat, manzil yoki «kafolat»ni o'zidan qo'shib yuborishi mumkin. Joylashdan oldin har bir raqam va va'dani o'qib chiqing.\n\n<b>3. O'z tilingizga keltiring</b>\nBalandparvoz so'zlarni olib tashlang. Matnni ovoz chiqarib o'qing: mijozga o'zingiz shunday gapirasizmi? Gapirmasangiz — qayta yozing.\n\n<b>4. Mijoz ma'lumotini kiritmang</b>\nIsm, telefon raqami, manzil, yozishma skrinshotlarini AI'ga yuklamang. Javob tayyorlash uchun vaziyatni umumiy tasvirlang.\n\n<b>5. Rasmda — haqiqiy mahsulot</b>\nAI rasm g'oya yoki fon uchun yaxshi. Lekin mahsulot va ishingizni haqiqiy surat bilan ko'rsating — aks holda mijoz kutganini olmaydi.\n\n✅ Qisqasi: AI — qoralama yozuvchi yordamchi, oxirgi so'z esa sizniki.\n\nSayt, SMM yoki reklama bo'yicha savol bormi? Bepul konsultatsiyaga yozing.\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#smm #kontent #vexoruz"
+ }
+}
