@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-23/1300/video.mp4",
+  "caption": "<b>🛍 Tanlov ko'p — mijoz tanlay olmayaptimi?</b>\n\nHamma mahsulot birdan ko'rinsa, mijoz chalg'iydi va «keyinroq» deb chiqib ketadi. Buni oson tuzatsa bo'ladi:\n\n1️⃣ <b>Avval eng ko'p so'ralganlar</b> — mijozlar ko'p so'raydigan 3–5 tasini birinchi qatorga qo'ying\n2️⃣ <b>Bo'limlarga ajrating</b> — saytda, Instagram aktualida yoki botda aniq nomli bo'limlar\n3️⃣ <b>Har biriga narx va bitta tugma</b> — rasm, narx va «Buyurtma berish» yoki «Yozish»\n\nMijoz qancha kam o'ylasa, shuncha tez yozadi 🙂\n\nKatalogingizni birga ko'rib chiqamiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#sayt #mijozpsixologiyasi #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
