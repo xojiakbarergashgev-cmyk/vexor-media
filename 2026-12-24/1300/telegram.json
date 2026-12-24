@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-24/1300/video.mp4",
+  "caption": "<b>🔖 Postingizni saqlab qo'yishadimi?</b>\n\nLayk bir zumda unutiladi. Saqlangan post esa mijozga keyin ham kerak bo'ladi — va u sizga qaytib keladi. Saqlanadigan post uchun 3 qoida:\n\n1️⃣ <b>Aniq foyda bering</b> — chek-list, narxlar ro'yxati yoki qisqa qo'llanma\n2️⃣ <b>Bitta post — bitta mavzu</b> — karuselda qadamma-qadam, har slaydda bitta fikr\n3️⃣ <b>Oxirida eslating</b> — «Keyin kerak bo'ladi — saqlab qo'ying» degan bitta qator\n\nKontent rejangizni birga tuzamiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#smm #instagram #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
