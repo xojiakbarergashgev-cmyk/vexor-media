@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-24/0900/post.png",
+  "caption": "<b>🎯 Eng yaxshi mijozingizga o'xshaganlarni toping</b>\n\nReklamani kimga ko'rsatishni bilmayapsizmi? Meta'da «O'xshash auditoriya» (Lookalike) bor: siz mijozlaringiz ro'yxatini berasiz, tizim ularga o'xshagan odamlarni topadi. 3 qoida:\n\n✅ <b>Manba — haqiqiy xaridorlar</b>. Sotib olgan yoki ariza qoldirganlar. Faqat roziligi bilan yig'ilgan bazadan\n✅ <b>Kamida 100 kishi</b> — Meta talabi shu. Ro'yxat qancha toza bo'lsa, natija shuncha aniq\n✅ <b>1% dan boshlang</b> — eng o'xshash odamlar shu yerda. Hududni xizmat ko'rsatadigan joyingiz bilan cheklang\n\nMijozlar bazasini yig'ish yoki reklamani sozlashda yordam kerakmi? Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #marketing #vexoruz",
+  "parse_mode": "HTML"
+ }
+}
