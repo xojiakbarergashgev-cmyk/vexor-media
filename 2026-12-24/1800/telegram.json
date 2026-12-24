@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-24/1800/s1.png",
+    "caption": "<b>Mijoz fikrini bilmasangiz, uni yo'qotishingiz mumkin 💬</b>\n\nNorozi mijoz ko'pincha hech narsa demaydi — shunchaki boshqa joyga ketadi. Xariddan keyingi qisqa so'rov buni oldindan ko'rsatadi:\n\n✅ To'g'ri payt — xizmatdan 1–3 kun keyin\n✅ 1–3 ta oddiy savol — baho, nima yoqdi, nimani yaxshilash kerak\n✅ Qulay joyda — Telegram, SMS yoki Direct, bitta havola bilan\n✅ Javobni ishga soling — past bahoga shaxsan bog'laning, takrorlangan muammoni tuzating\n\nFikr — bu bepul maslahat. Faqat so'rash kerak 🙂\n\nSo'rov, CRM va avtomatik xabarlarni sozlashda yordam beramiz. Bepul konsultatsiya uchun yozing:\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#mijoz #CRM #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-24/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-24/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-24/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-24/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-24/1800/s6.png"
+   }
+  ]
+ }
+}
