@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-25/1300/video.mp4",
+  "caption": "<b>🎨 Postingizni logotipsiz ham tanishadimi?</b>\n\nLentada yuzlab post o'tadi. Agar har postingiz har xil ko'rinsa, mijoz uni sizniki deb eslab qolmaydi. Bir xil uslub uchun 3 qoida:\n\n1️⃣ <b>2–3 ta asosiy rang</b> — tanlab oling va doim shularni ishlating\n2️⃣ <b>1–2 ta shrift</b> — sarlavhaga bittasi, matnga bittasi, telefonda o'qilsin\n3️⃣ <b>Bitta shablon</b> — logotip va kontaktlar doim bir joyda, faqat matn va rasm o'zgaradi\n\nSahifangiz uchun uslubni birga tuzamiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#smm #dizayn #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
