@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-25/0900/post.png",
+  "caption": "<b>📞 Javobsiz qo'ng'iroq — yo'qolgan mijoz</b>\n\nMijoz qo'ng'iroq qildi, siz band edingiz. U kutib o'tirmaydi — keyingi raqamga qo'ng'iroq qiladi. Shuning uchun 3 qoida:\n\n✅ <b>Tez qayta qo'ng'iroq.</b> O'tkazib yubordingizmi — imkon qadar tez o'zingiz qayta qo'ng'iroq qiling\n✅ <b>Band bo'lsangiz — avto xabar.</b> «Qo'ng'iroqingizni ko'rdik, tez orada bog'lanamiz» — SMS yoki Telegram orqali\n✅ <b>Har qo'ng'iroq CRM'da.</b> Kim, nima so'radi, natija nima. Mas'ul xodim va eslatma bilan — hech kim unutilmaydi\n\nQo'ng'iroqlarni CRM'ga ulab, avtomatik xabar sozlashni xohlaysizmi? Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #biznes #vexor_uz",
+  "parse_mode": "HTML"
+ }
+}
