@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-27/1800/s1.png",
+    "caption": "<b>Bitta bajarilgan ish — eng yaxshi reklama 📂</b>\n\n«Biz sifatli ishlaymiz» degan gapdan ko'ra, bitta haqiqiy ish hikoyasi ko'proq ishontiradi. Keys postini 4 qismda yozing:\n\n✅ Vaziyat — mijoz kim va qanday muammo bor edi\n✅ Yechim — nima qildingiz, qancha vaqtda, oddiy tilda\n✅ Natija — faqat haqiqiy: oldin/keyin rasm, mijoz so'zi yoki aniq raqam\n✅ Keyingi qadam — bitta chaqiriq: «Sizda ham shunday vazifa bormi? Yozing»\n\nMuhim: mijoz ismi, rasmi va so'zlari — faqat uning ruxsati bilan 🤝\n\nSayt, SMM va reklamada ishingizni tushunarli ko'rsatishda yordam beramiz. Bepul konsultatsiya uchun yozing:\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#kontent #SMM #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-27/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-27/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-27/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-27/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-27/1800/s6.png"
+   }
+  ]
+ }
+}
