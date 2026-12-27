@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-27/1300/video.mp4",
+  "caption": "<b>🎥 Kanalingizda sizni ko'rishadimi?</b>\n\nFaqat rasm va matn bo'lsa, ortida tirik odam borligi sezilmaydi. Telegram'dagi dumaloq video (video xabar) — kanalni jonli qilishning eng oddiy yo'li. 3 qoida:\n\n1️⃣ <b>Yuzingiz va ish joyi</b> — o'zingiz gapiring, fonda do'kon yoki ustaxona ko'rinsin\n2️⃣ <b>Bitta qisqa fikr</b> — 1 daqiqagacha: yangilik, maslahat yoki savolga javob\n3️⃣ <b>Oxirida bitta chaqiriq</b> — «savolingizni yozing» yoki «buyurtma — havolada»\n\nKanalingiz uchun kontent rejani birga tuzamiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#telegram #smm #vexoruz",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}

@@ -176,3 +176,4 @@
 - 2026-12-25 | 13:00 video | Bir xil vizual uslub — sahifa logotipsiz tanilsin: 3 qoida (2–3 asosiy rang, 1–2 shrift — sarlavha/matn, bitta shablon — logotip va kontaktlar doim bir joyda)
 - 2026-12-25 | 18:00 matn | Bayramdan keyingi sokin kunlar — raqamli tartib: 5 ish (eski aksiya/narx/bayram ish tartibini hamma joydan olib tashlash, CRM bazani tozalash — takroriy kontakt/javobsiz ariza, bayram xaridorlariga rozilik bilan ism bilan rahmat, 2–3 haftalik kontent zaxirasi, reklamada kichik byudjetli sinov)
 - 2026-12-27 | 09:00 rasm | Hammaga bir xil xabar yubormang — CRM'da mijozlarni teglar bilan guruhlash: 3 qoida (xarid holati — yangi/doimiy/uzoq vaqt kelmagan, qiziqish — qaysi xizmat/mahsulot, har guruhga o'z xabari — rozilik bilan)
+- 2026-12-27 | 13:00 video | Telegram'da dumaloq video (video xabar) — kanal jonli ko'rinsin: 3 qoida (yuzingiz va ish joyi fonda, bitta qisqa fikr — 1 daqiqagacha, oxirida bitta chaqiriq)
