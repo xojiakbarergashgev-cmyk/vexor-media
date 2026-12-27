@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-27/0900/post.png",
+  "caption": "<b>🗂 Hammaga bir xil xabar yubormang</b>\n\nYangi mijozga ham, 5 yildan beri keladigan mijozga ham bir xil xabar boradi — biri tushunmaydi, ikkinchisi zerikadi. Yechim oddiy: bazani CRM'da teglar bilan guruhlang.\n\n✅ <b>Xarid holati.</b> Yangi, doimiy, uzoq vaqt kelmagan — har biriga alohida teg\n✅ <b>Qiziqish.</b> Qaysi xizmat yoki mahsulotni so'ragan yoki olgan — shuni belgilab qo'ying\n✅ <b>Har guruhga o'z xabari.</b> Yangiga — tanishtiruv, eski mijozga — eslatma. Faqat roziligi borlarga\n\nCRM'da teglar va guruhlarni sozlab berishimizni xohlaysizmi? Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #biznes #vexor_uz",
+  "parse_mode": "HTML"
+ }
+}
