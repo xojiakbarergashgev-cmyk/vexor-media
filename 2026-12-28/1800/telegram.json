@@ -1,0 +1,8 @@
+{
+ "method": "sendMessage",
+ "payload": {
+  "chat_id": "@vexor_uz",
+  "parse_mode": "HTML",
+  "text": "<b>🔐 Xodimlarga sahifa va CRM'ga kirishni qanday berish kerak?</b>\n\nMenejer, SMM'chi yoki reklama mutaxassisi bilan ishlaysiz — ularga Instagram, reklama kabineti, CRM kerak. Ko'pchilik shunchaki o'z parolini yuborib qo'yadi. Xodim ketganda esa muammo boshlanadi: kim nimaga kira oladi — hech kim bilmaydi.\n\nMana 5 ta oddiy qoida:\n\n<b>1. Har kimga o'z kirishi</b>\nBitta umumiy login emas — har bir xodim o'z akkaunti orqali kirsin. Shunda kim nima qilgani ko'rinib turadi.\n\n<b>2. Faqat kerakli huquq</b>\nMeta Business Suite'da (Instagram + Facebook + reklama) va ko'p CRM'larda rollar bor. Post joylaydigan odamga to'lov va sozlamalar kerak emas — to'liq admin huquqi faqat egasida qolsin.\n\n<b>3. Parolni chatda yubormang</b>\nAsosiy hisob paroli yozishmada qolib ketmasin. Imkon bo'lsa, rol orqali taklif yuboring; parol kerak bo'lsa — keyin almashtiring.\n\n<b>4. Xodim ketgan kuni — kirishni o'chiring</b>\nSahifa, reklama kabineti, CRM, Telegram kanal adminligi, pochta — hammasidan o'sha kuni. Oldindan ro'yxat tuzib qo'ysangiz, hech narsa esdan chiqmaydi.\n\n<b>5. Oyiga bir marta tekshiring</b>\nKimlar admin, kimlar ruxsatga ega — 5 daqiqalik ko'rib chiqish. Eski frilanser yoki tanimagan akkaunt chiqsa, olib tashlang.\n\n✅ Sahifa, reklama va mijozlar bazasi — biznesingiz mulki. Ular bitta odamning parolida qolmasin.\n\nCRM'ni sozlash yoki xodimlar uchun kirish tartibini yo'lga qo'yishda yordam kerakmi? Bepul konsultatsiyaga yozing — birga ko'rib chiqamiz.\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#vexor_uz #CRM #biznes"
+ }
+}
