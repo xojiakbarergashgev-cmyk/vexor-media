@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-28/1300/video.mp4",
+  "caption": "<b>Mijoz nega sotib olmadi? 🤔</b>\n\nAriza keldi, gaplashdingiz, lekin xarid bo'lmadi. Sababini yozmasangiz — keyingi oy ham xuddi shu joyda mijoz yo'qotasiz.\n\n✅ Har rad etilgan arizaga bitta sabab: qimmat, muddat, boshqasini tanladi, javob bermadi\n✅ Sabablarni CRM'da tayyor ro'yxatdan tanlang — hamma bir xil yozadi\n✅ Oy oxirida sanang va eng ko'p takrorlanganini birinchi tuzating\n\nCRM'ni shunday sozlashda yordam kerak bo'lsa, bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#CRM #sotuv #biznes",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
