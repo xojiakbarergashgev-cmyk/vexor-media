@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-28/0900/post.png",
+  "caption": "<b>🔁 Reklama avval ishlardi, endi jim?</b>\n\nKo'pincha sabab oddiy: bir xil odamlar bitta rasmni qayta-qayta ko'raverib, endi uni sezmay o'tib ketadi. Reklamani o'chirishga shoshilmang — avval tekshiring.\n\n✅ <b>Chastotani kuzating.</b> Ads Manager'da «Chastota» ustuni — bir odam reklamani o'rtacha necha marta ko'rganini ko'rsatadi\n✅ <b>Natija pasaysa — ko'rinishni yangilang.</b> Yangi rasm/video yoki birinchi qatorni almashtiring, taklif o'sha qolsin\n✅ <b>Zaxira tayyor tursin.</b> Oldindan 2–3 ta kreativ tayyorlab, navbat bilan qo'yib boring\n\nReklamangizni birga ko'rib chiqaylikmi? Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #SMM #vexor_uz",
+  "parse_mode": "HTML"
+ }
+}

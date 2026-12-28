@@ -178,3 +178,4 @@
 - 2026-12-27 | 09:00 rasm | Hammaga bir xil xabar yubormang — CRM'da mijozlarni teglar bilan guruhlash: 3 qoida (xarid holati — yangi/doimiy/uzoq vaqt kelmagan, qiziqish — qaysi xizmat/mahsulot, har guruhga o'z xabari — rozilik bilan)
 - 2026-12-27 | 13:00 video | Telegram'da dumaloq video (video xabar) — kanal jonli ko'rinsin: 3 qoida (yuzingiz va ish joyi fonda, bitta qisqa fikr — 1 daqiqagacha, oxirida bitta chaqiriq)
 - 2026-12-27 | 18:00 karusel | Mijoz keysi (case study) — bajarilgan ishni post qilish: 4 qism (vaziyat — mijoz va muammo, ruxsat bilan; yechim — qadamlar va muddat oddiy tilda; natija — faqat haqiqiy: oldin/keyin, mijoz so'zi, aniq raqam; keyingi qadam — bitta chaqiriq)
+- 2026-12-28 | 09:00 rasm | Reklama ishlamay qoldimi? Kreativ «charchashi»: 3 qoida (Ads Manager'da «Chastota»ni kuzatish, natija pasaysa — yangi rasm/video yoki birinchi qator, taklif o'sha; 2–3 zaxira kreativni navbat bilan almashtirish)
