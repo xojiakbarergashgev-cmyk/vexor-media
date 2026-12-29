@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-29/1300/video.mp4",
+  "caption": "<b>«Oxirgi 3 ta qoldi!» — mijoz bunga hali ham ishonadimi? 🤔</b>\n\nHar kuni bir xil «shoshiling» deyilsa, mijoz shoshilmaydi — shunchaki kutib turadi. Halol cheklov esa ishlaydi:\n\n✅ Aniq sana yozing: «tez orada» emas — «31-dekabrgacha»\n✅ Faqat haqiqiy cheklovni ayting — o'ylab topilgan son ishonchni buzadi\n✅ Muddat o'tdimi — aksiya ham tugadi, e'lonni hamma joydan olib tashlang\n\nYangi yil aksiyasini halol va tushunarli qilib tuzishda yordam kerak bo'lsa, bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#aksiya #marketing #biznes",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
