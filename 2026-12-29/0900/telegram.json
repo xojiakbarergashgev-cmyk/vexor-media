@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-29/0900/post.png",
+  "caption": "<b>#️⃣ 30 ta xeshteg — ko'proq odam degani emas</b>\n\nPost ostiga o'nlab umumiy teglarni tizib qo'yish o'rniga, bir nechta aniq tegni tanlang. Bunda postingiz kerakli odamlarga ko'rinadi, matn ham toza qoladi.\n\n✅ <b>Mavzuga mos teg</b> — xizmat yoki mahsulot nomi: #tortbuyurtma, #saytyaratish\n✅ <b>Shahar tegi</b> — mijozingiz qayerda bo'lsa: #toshkent, #samarqand\n✅ <b>O'z brend tegingiz</b> — #brendnomi, hamma ishlaringiz bitta joyda yig'iladi\n\n3–5 ta shunday teg yetarli. #love, #instagood kabi umumiy teglar sizga mijoz olib kelmaydi.\n\nSahifangizni birga ko'rib chiqaylikmi? Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#SMM #Instagram #vexor_uz",
+  "parse_mode": "HTML"
+ }
+}
