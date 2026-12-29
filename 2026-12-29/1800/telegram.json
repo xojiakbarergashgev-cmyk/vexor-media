@@ -1,0 +1,33 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-29/1800/s1.png",
+    "caption": "<b>Qaysi post haqiqatan ishladi? 📊</b>\n\nLike ko'p — lekin yozgan yo'q? Demak, faqat like'ga qarash kam. Instagram statistikasida (post ostida «Statistikani ko'rish») shu 4 ko'rsatkichga qarang:\n\n✅ Qamrov — postni nechta odam ko'rdi, yangi odamlarga yetdimi\n✅ Saqlash va ulashish — foydali deb topishdi, tanishiga yuborishdi\n✅ Profilga o'tish va havola — qiziqib, sizni yaqinroq bilmoqchi bo'lishdi\n✅ Yozish va ariza — biznes uchun asosiy natija\n\nOyiga bir marta eng yaxshi 3 postni toping va keyingi oy shunga o'xshashini ko'proq qiling 🙌\n\nKontent va reklama natijasini birga ko'rib chiqamiz. Bepul konsultatsiya uchun yozing:\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#SMM #instagram #vexoruz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-29/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-29/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-29/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-29/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-29/1800/s6.png"
+   }
+  ]
+ }
+}
