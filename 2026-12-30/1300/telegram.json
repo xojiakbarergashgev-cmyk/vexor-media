@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-30/1300/video.mp4",
+  "caption": "<b>Xodim kerak, lekin e'longa hech kim yozmayaptimi? 🤔</b>\n\nKo'pincha muammo nomzodlarda emas — e'lonning o'zida. Odam nimaga yozayotganini tushunmasa, o'tib ketadi:\n\n✅ Vazifani aniq yozing: «ishchi kerak» emas — lavozim va asosiy ishlar\n✅ Shartlarni ochiq ayting: ish vaqti, manzil yoki masofaviy, maosh oralig'i\n✅ Ariza uchun bitta yo'l qoldiring va qachongacha javob berishingizni yozing\n\nIsh e'lonini kanal, Instagram yoki sayt uchun tushunarli qilib tuzishda yordam kerak bo'lsa, bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#biznes #tadbirkor #xodim",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
