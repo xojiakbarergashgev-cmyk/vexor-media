@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-30/0900/post.png",
+  "caption": "<b>🎯 2027 uchun maqsad: «ko'proq mijoz» emas — aniq raqam</b>\n\nYangi yil arafasida ko'pchilik «kelasi yil ko'proq sotamiz» deydi. Lekin o'lchab bo'lmaydigan maqsadni kuzatib ham bo'lmaydi. Shuning uchun uni raqamga aylantiring:\n\n✅ <b>Bitta aniq raqam</b> — oyiga nechta ariza yoki sotuv. O'tgan oylardagi o'z natijangizdan boshlang\n✅ <b>Manbasini belgilang</b> — Instagram, sayt yoki reklama. CRM'da har arizaga manbasini yozib boring\n✅ <b>Har hafta 15 daqiqa</b> — reja va faktni solishtiring. Ortda qolsangiz, bitta narsani o'zgartirib ko'ring\n\nBitta raqam — o'nta noaniq istakdan foydaliroq.\n\nMaqsadingizga qaysi kanal tezroq olib boradi — birga ko'rib chiqamiz. Bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#biznes #CRM #vexor_uz",
+  "parse_mode": "HTML"
+ }
+}
