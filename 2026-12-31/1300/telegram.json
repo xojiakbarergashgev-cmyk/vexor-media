@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2026-12-31/1300/video.mp4",
+  "caption": "<b>«Keyin qo'ng'iroq qilaman» — va unutib qo'ydingizmi? 📞</b>\n\nMijoz «o'ylab ko'raman» dedi, siz «ertaga yozaman» dedingiz. Ertasi kuni esa ish ko'p, u esa boshqa joydan sotib oldi. Buni xotira emas, CRM ushlab tursin:\n\n✅ Har suhbatdan keyin vazifa qo'ying: nima qilish kerak va qachon\n✅ Eslatmani yoqing — vaqti kelganda CRM o'zi eslatsin\n✅ Kunni bugungi vazifalar ro'yxatidan boshlang, bajarilmaganiga yangi sana qo'ying\n\nCRM'ni biznesingizga moslab sozlashda yordam kerak bo'lsa, bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#crm #biznes #tadbirkor",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
