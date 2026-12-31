@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2026-12-31/0900/post.png",
+  "caption": "<b>🕵️ O'z biznesingizga mijoz bo'lib yozib ko'ring</b>\n\nSiz biznesni ichkaridan ko'rasiz, mijoz esa — tashqaridan. Yil oxirida bir marta oddiy mijoz bo'lib sinab ko'ring (yaqin odamingizdan so'rasangiz ham bo'ladi):\n\n✅ <b>Direktga yozing</b> — javob qancha vaqtda keldi? Narx va keyingi qadam aniq aytildimi?\n✅ <b>Qo'ng'iroq qiling</b> — kim ko'tardi, nima dedi? Savolingizga javob oldingizmi?\n✅ <b>Saytdan ariza qoldiring</b> — ariza CRM'ga tushdimi? Kim va qachon qayta bog'landi?\n\nQayerda kutib qolsangiz — mijoz ham o'sha joyda ketib qoladi. O'shani birinchi tuzating.\n\nNatijani birga ko'rib chiqamiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#mijoz #CRM #vexor_uz",
+  "parse_mode": "HTML"
+ }
+}
