@@ -1,0 +1,16 @@
+<b>🤖 Telegram bot buyurtma olsin — unda bo'lishi kerak 4 narsa</b>
+
+Bot to'g'ri tuzilsa, oddiy buyurtmalarni siz band bo'lganingizda ham qabul qiladi. Faqat shu 4 narsani unutmang:
+
+✅ <b>Menyu tugmalari</b> — Katalog, Narxlar, Buyurtma, Operator. Mijoz yozib o'tirmasin, bosib tanlasin
+✅ <b>Katalog</b> — haqiqiy rasm, aniq narx, 1–2 qatorda nima kiradi
+✅ <b>Oddiy buyurtma</b> — ism, telefon (mijoz roziligida), manzil yoki vaqt. Ortiqcha savol yo'q
+✅ <b>Buyurtma yo'qolmasin</b> — darhol admin guruhiga yoki CRM'ga tushsin, mijozga «Qabul qilindi» xabari borsin
+
+Va eng muhimi: «Operator» tugmasi doim ko'rinsin — murakkab savolni odam hal qiladi 🙌
+
+Bot, sayt va CRM'ni birga sozlaymiz. Bepul konsultatsiya uchun yozing:
+📩 @ergashev_395
+🌐 vexoruz.tiiny.site
+
+#telegrambot #avtomatlashtirish #vexor_uz

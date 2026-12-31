@@ -1,0 +1,34 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "chat_id": "@vexor_uz",
+  "media": [
+   {
+    "type": "photo",
+    "media": "2026-12-31/1800/s1.png",
+    "caption": "<b>🤖 Telegram bot buyurtma olsin — unda bo'lishi kerak 4 narsa</b>\n\nBot to'g'ri tuzilsa, oddiy buyurtmalarni siz band bo'lganingizda ham qabul qiladi. Faqat shu 4 narsani unutmang:\n\n✅ <b>Menyu tugmalari</b> — Katalog, Narxlar, Buyurtma, Operator. Mijoz yozib o'tirmasin, bosib tanlasin\n✅ <b>Katalog</b> — haqiqiy rasm, aniq narx, 1–2 qatorda nima kiradi\n✅ <b>Oddiy buyurtma</b> — ism, telefon (mijoz roziligida), manzil yoki vaqt. Ortiqcha savol yo'q\n✅ <b>Buyurtma yo'qolmasin</b> — darhol admin guruhiga yoki CRM'ga tushsin, mijozga «Qabul qilindi» xabari borsin\n\nVa eng muhimi: «Operator» tugmasi doim ko'rinsin — murakkab savolni odam hal qiladi 🙌\n\nBot, sayt va CRM'ni birga sozlaymiz. Bepul konsultatsiya uchun yozing:\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#telegrambot #avtomatlashtirish #vexor_uz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-31/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-31/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-31/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-31/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2026-12-31/1800/s6.png"
+   }
+  ]
+ }
+}
