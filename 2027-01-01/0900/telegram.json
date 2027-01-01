@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2027-01-01/0900/post.png",
+  "caption": "<b>📅 2027 marketing kalendarini bugun tuzing</b>\n\nYangi yil muborak! 🎉 Ko'p biznes bayram aksiyasini bayramdan bir kun oldin eslaydi — rasm shoshib tayyorlanadi, reklama kech chiqadi. Yil boshida 30 daqiqa ajrating:\n\n✅ <b>Sanalarni bir joyga yozing</b> — 8-mart, Navro'z, hayitlar, 1-sentabr, Yangi yil. Faqat sohangizga moslarini.\n✅ <b>2–3 hafta oldin tayyorlaning</b> — aksiya, rasm/video va reklama byudjetini oldindan rejalang.\n✅ <b>O'z sanalaringizni qo'shing</b> — mavsumingiz, biznes tashkil topgan kun, yangi xizmat chiqishi.\n\nKalendar tayyor bo'lsa, kontent ham, reklama ham o'z vaqtida chiqadi.\n\nBiznesingiz uchun yillik rejani birga tuzamiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#marketing #SMM #vexor_uz",
+  "parse_mode": "HTML"
+ }
+}
