@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2027-01-01/1300/video.mp4",
+  "caption": "<b>Konkurs o'tkazdingiz — obunachi ko'paydi, mijoz esa kelmadimi? 🎁</b>\n\nKonkurs sotuv olib kelishi uchun uni to'g'ri tuzish kerak:\n\n✅ Sovrin — o'z mahsulotingiz yoki xizmatingiz. Shunda qatnashganlar orasida haqiqiy mijozlar ko'proq bo'ladi\n✅ Shartlar oddiy va ochiq: tugash sanasi, qatnashish tartibi, g'olib qanday tanlanadi\n✅ G'olibni aytilgan kuni e'lon qiling va sovrin topshirilganini ko'rsating\n\nKonkurs rejasini biznesingizga moslab tuzishda yordam kerak bo'lsa, bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#smm #instagram #biznes",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
