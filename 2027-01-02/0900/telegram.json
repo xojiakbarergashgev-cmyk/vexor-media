@@ -1,0 +1,8 @@
+{
+ "method": "sendPhoto",
+ "payload": {
+  "photo": "2027-01-02/0900/post.png",
+  "caption": "<b>🎯 Reklama maqsadini natijaga qarab tanlang</b>\n\nAds Manager'da birinchi savol — «Maqsad». Ko'pchilik «Trafik»ni tanlaydi-yu, keyin «nega hech kim yozmayapti?» deb hayron bo'ladi. Reklama aynan siz tanlagan natijaga ishlaydi:\n\n✅ <b>Direktga yozishsin</b> — «Engagement», xabar joyi: Instagram Direct.\n✅ <b>Ariza qoldirishsin</b> — «Leads», ism va telefon so'raladigan qisqa forma.\n✅ <b>Saytga kirishsin</b> — «Traffic». Lekin natijani kirishlar bilan emas, kelgan arizalar bilan o'lchang.\n\nAvval «menga nima kerak?» deb o'ylang — keyin tugmani bosing.\n\nReklamangizni birga sozlab beramiz — bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#targetreklama #SMM #vexor_uz",
+  "parse_mode": "HTML"
+ }
+}
