@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "payload": {
+  "video": "2027-01-02/1300/video.mp4",
+  "caption": "<b>Mahsulotingiz yaxshi, lekin rasmi uni ko'rsatmayaptimi? 📸</b>\n\nOnlayn mijoz mahsulotni ushlab ko'rolmaydi — qarorni rasmga qarab qiladi. Telefonda ham yaxshi surat olsa bo'ladi:\n\n✅ Kunduzi deraza yonida, tabiiy yorug'likda oling — chaqnoq ranglarni buzadi\n✅ Oq yoki bir rangli toza fon — ko'z faqat mahsulotga tushsin\n✅ Old, yon va yaqin plan + hajmini tushunish uchun qo'lda ko'rsating\n\nSayt yoki sahifangizni haqiqiy rasmlar bilan tayyorlashda yordam kerak bo'lsa, bepul konsultatsiyaga yozing 👇\n\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#smm #instagram #biznes",
+  "parse_mode": "HTML",
+  "supports_streaming": true,
+  "width": 1080,
+  "height": 1920
+ }
+}
