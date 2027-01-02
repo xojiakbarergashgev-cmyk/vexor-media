@@ -1,0 +1,34 @@
+{
+ "method": "sendMediaGroup",
+ "payload": {
+  "chat_id": "@vexor_uz",
+  "media": [
+   {
+    "type": "photo",
+    "media": "2027-01-02/1800/s1.png",
+    "caption": "<b>🎯 Nega mijoz aynan sizni tanlashi kerak?</b>\n\nAgar bunga bitta gapda javob bera olmasangiz, mijoz ham bilmaydi — va narxga qarab tanlaydi. Farqingizni topish uchun 4 qadam:\n\n✅ <b>Mijozlardan so'rang</b> — «Nega aynan bizni tanladingiz?» Takrorlangan javob — haqiqiy kuchingiz\n✅ <b>Raqobatchilarni ko'ring</b> — hamma «sifatli, arzon, tez» desa, bu farq emas\n✅ <b>Bitta gapda yozing</b> — kimga, qanday natija, qanday aniq farq bilan\n✅ <b>Hamma joyga qo'ying</b> — bio, saytning birinchi ekrani, reklama. Isbot: haqiqiy ishlar va mijoz fikri (ruxsat bilan)\n\nFaqat bajara oladiganingizni va'da qiling 🙌\n\nFarqingizni sayt va reklamada birga ko'rsatamiz. Bepul konsultatsiya:\n📩 @ergashev_395\n🌐 vexoruz.tiiny.site\n\n#marketing #biznes #vexor_uz",
+    "parse_mode": "HTML"
+   },
+   {
+    "type": "photo",
+    "media": "2027-01-02/1800/s2.png"
+   },
+   {
+    "type": "photo",
+    "media": "2027-01-02/1800/s3.png"
+   },
+   {
+    "type": "photo",
+    "media": "2027-01-02/1800/s4.png"
+   },
+   {
+    "type": "photo",
+    "media": "2027-01-02/1800/s5.png"
+   },
+   {
+    "type": "photo",
+    "media": "2027-01-02/1800/s6.png"
+   }
+  ]
+ }
+}
